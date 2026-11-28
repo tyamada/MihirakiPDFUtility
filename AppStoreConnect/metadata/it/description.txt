@@ -23,7 +23,7 @@ Scarica manga di esempio ufficiali direttamente nell'app per provare subito la v
 Apri ed esporta PDF protetti da password. Modifica proprietà del documento come titolo, autore e parole chiave.
 
 ■ Diagnostica sul dispositivo e registri locali
-Esegui test di prestazioni e consulta i registri di diagnostica conservati localmente per 14 giorni. In caso di problemi, puoi controllare il report di diagnostica prima di scegliere se condividerlo manualmente (nessun invio automatico, dati personali o contenuti PDF mai inclusi).
+Puoi eseguire test delle prestazioni e consultare i registri di diagnostica, conservati sul dispositivo per 14 giorni. In caso di problemi, puoi leggere il report di diagnostica e decidere se condividerlo. Il report non viene inviato automaticamente e non contiene dati personali né contenuti dei PDF.
 
 ■ Ottimizzato per il grande schermo di iPad
 Supporta scorciatoie da tastiera, gesti del trackpad e multitasking con Split View e Slide Over per sfruttare appieno l'ampio schermo di iPad.

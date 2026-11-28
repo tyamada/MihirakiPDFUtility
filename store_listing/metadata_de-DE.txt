@@ -32,8 +32,8 @@ Schneiden Sie unnötige Ränder von gescannten Dokumenten ab, indem Sie für jed
 ■ Sicherheit & Metadaten
 Unterstützung für passwortgeschützte PDFs. Bearbeiten Sie Dokumenteigenschaften wie Titel, Autor, Thema und Schlüsselwörter.
 
-■ Diagnose & Audit-Protokolle
-Führen Sie In-App-Diagnosetests durch und überprüfen Sie lokale Audit-Protokolle (24-Stunden-Aufbewahrung, datenschutzgeschützt ohne externe Übertragung, teilbar).
+■ Diagnoseprotokolle auf dem Gerät
+Sie können Leistungstests durchführen und Diagnoseprotokolle einsehen, die 14 Tage lang auf Ihrem Gerät gespeichert werden. Bei Problemen können Sie den Diagnosebericht prüfen und selbst entscheiden, ob Sie ihn teilen möchten. Der Bericht wird nicht automatisch übertragen und enthält weder personenbezogene Daten noch PDF-Inhalte.
 
 ■ Desktop-bereit (ChromeOS)
 Optimiert für große Bildschirme und Chromebooks mit Tastenkombinationen und Mauskontextmenüs.

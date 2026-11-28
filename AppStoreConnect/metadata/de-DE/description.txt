@@ -23,7 +23,7 @@ Laden Sie offizielle Beispiel-Mangas direkt in der App herunter, um Doppelseiten
 Passwortgeschützte PDFs öffnen und speichern. Dokumenteigenschaften wie Titel, Autor und Schlüsselwörter bearbeiten.
 
 ■ Diagnoseprotokolle auf dem Gerät
-Führen Sie Leistungstests durch und prüfen Sie Diagnoseprotokolle, die 14 Tage lang lokal auf Ihrem Gerät gespeichert werden. Bei Problemen können Sie den Diagnosebericht einsehen und manuell teilen (keine automatische Übertragung, keine persönlichen Daten oder PDF-Inhalte).
+Sie können Leistungstests durchführen und Diagnoseprotokolle einsehen, die 14 Tage lang auf Ihrem Gerät gespeichert werden. Bei Problemen können Sie den Diagnosebericht prüfen und selbst entscheiden, ob Sie ihn teilen möchten. Der Bericht wird nicht automatisch übertragen und enthält weder personenbezogene Daten noch PDF-Inhalte.
 
 ■ Optimiert für iPad-Displays
 Unterstützt Tastaturkurzbefehle, Trackpad-Gesten sowie Multitasking über Split View und Slide Over, um den großen Bildschirm des iPad optimal zu nutzen.

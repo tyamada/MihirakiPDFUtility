@@ -23,7 +23,7 @@ Téléchargez des exemples de mangas officiels dans l'application pour tester im
 Ouvrez et exportez des PDF protégés par mot de passe. Modifiez le titre, l'auteur et les propriétés du document.
 
 ■ Diagnostics locaux et journaux d'audit
-Exécutez des tests de performance et consultez les journaux de diagnostic conservés localement pendant 14 jours. En cas de problème, vous pouvez vérifier le contenu du rapport avant de choisir de le partager manuellement (aucun envoi automatique, aucune donnée personnelle ou contenu PDF).
+Vous pouvez lancer des tests de performance et consulter les journaux de diagnostic conservés sur votre appareil pendant 14 jours. En cas de problème, vous pouvez lire le rapport de diagnostic et décider de le partager. Le rapport n’est pas envoyé automatiquement et ne contient ni données personnelles ni contenu de vos PDF.
 
 ■ Optimisé pour le grand écran de l'iPad
 Prend en charge les raccourcis clavier, le trackpad et le multitâche avec Split View et Slide Over pour profiter pleinement du grand écran de l'iPad.

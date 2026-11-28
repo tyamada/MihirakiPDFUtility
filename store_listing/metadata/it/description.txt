@@ -16,8 +16,8 @@ Rimuovi i margini non necessari dai documenti scansionati specificando una perce
 ■ Sicurezza e metadati
 Supporto per PDF protetti da password. Modifica le proprietà del documento come Titolo, Autore, Soggetto e Parole chiave.
 
-■ Diagnostica e log di audit
-Esegui test diagnostici rapidi in-app e ispeziona i log di audit locali (conservazione di 24 ore, protetti da privacy senza trasmissione esterna, condivisibili).
+■ Diagnostica sul dispositivo e registri locali
+Puoi eseguire test delle prestazioni e consultare i registri di diagnostica, conservati sul dispositivo per 14 giorni. In caso di problemi, puoi leggere il report di diagnostica e decidere se condividerlo. Il report non viene inviato automaticamente e non contiene dati personali né contenuti dei PDF.
 
 ■ Pronto per desktop (ChromeOS)
 Migliorato per grandi schermi e Chromebook con scorciatoie da tastiera e menu contestuali del mouse.

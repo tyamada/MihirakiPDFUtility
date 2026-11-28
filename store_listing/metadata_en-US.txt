@@ -32,8 +32,8 @@ Cut off unnecessary margins from scanned documents by specifying a percentage fo
 ■ Security & Metadata
 Support for password-protected PDFs. Edit document properties like Title, Author, Subject, and Keywords.
 
-■ Diagnostics & Audit Logs
-Run quick in-app diagnostic tests and inspect local audit logs (24-hour retention, privacy-protected with no external transmission, shareable).
+■ On-Device Diagnostics & Audit Logs
+Run performance tests and view diagnostic logs kept on your device for 14 days. If you encounter a problem, you can review the diagnostic report and decide whether to share it. The app never sends diagnostic reports automatically. Reports contain no personal data or PDF content.
 
 ■ Large Screen Ready (iPad & Mac)
 Enhanced for large screens with keyboard shortcuts, trackpad support, and multi-window multitasking on iPad and Mac.
