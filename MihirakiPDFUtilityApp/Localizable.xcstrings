@@ -92,6 +92,12 @@
             "state" : "translated",
             "value" : "%1$lld / %2$lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld"
+          }
         }
       }
     },
@@ -180,6 +186,12 @@
             "state" : "translated",
             "value" : "%lld ms"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld มิลลิวินาที"
+          }
         }
       }
     },
@@ -264,6 +276,12 @@
           }
         },
         "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld%%"
@@ -356,6 +374,12 @@
             "state" : "machine_translated",
             "value" : "5,000,000次整數運算（總和檢查碼：%llu）"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำนวณจำนวนเต็ม 5,000,000 ครั้ง (checksum: %llu)"
+          }
         }
       }
     },
@@ -445,6 +469,12 @@
             "state" : "machine_translated",
             "value" : "一次性消耗型購買"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การซื้อแบบสิ้นเปลืองครั้งเดียว"
+          }
         }
       }
     },
@@ -532,6 +562,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "操作"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทำงาน"
           }
         }
       }
@@ -621,6 +657,12 @@
             "state" : "machine_translated",
             "value" : "從「編輯頁面」選單新增另一個PDF。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มไฟล์ PDF อื่นได้จากเมนูแก้ไขหน้า"
+          }
         }
       }
     },
@@ -708,6 +750,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新增 PDF"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่ม PDF"
           }
         }
       }
@@ -797,6 +845,12 @@
             "state" : "machine_translated",
             "value" : "同意並開啟"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยอมรับและเปิด"
+          }
         }
       }
     },
@@ -884,6 +938,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全部"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทั้งหมด"
           }
         }
       }
@@ -973,6 +1033,12 @@
             "state" : "machine_translated",
             "value" : "無需購買即可使用所有PDF編輯功能。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฟีเจอร์แก้ไข PDF ทั้งหมดใช้งานได้โดยไม่ต้องซื้อ"
+          }
         }
       }
     },
@@ -1060,6 +1126,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "發生未知的錯誤。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ"
           }
         }
       }
@@ -1156,6 +1228,12 @@
             "state" : "translated",
             "value" : "Ícone do app"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนแอป"
+          }
         }
       }
     },
@@ -1243,6 +1321,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "App名稱"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อแอป"
           }
         }
       }
@@ -1332,6 +1416,12 @@
             "state" : "translated",
             "value" : "應用程式"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แอปพลิเคชัน"
+          }
         }
       }
     },
@@ -1419,6 +1509,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "應用"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้"
           }
         }
       }
@@ -1514,6 +1610,12 @@
             "state" : "machine_translated",
             "value" : "自動"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อัตโนมัติ"
+          }
         }
       }
     },
@@ -1602,6 +1704,12 @@
             "state" : "translated",
             "value" : "升冪"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "น้อยไปมาก"
+          }
         }
       }
     },
@@ -1689,6 +1797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "作者"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้แต่ง"
           }
         }
       }
@@ -1785,6 +1899,12 @@
             "state" : "translated",
             "value" : "Distintivo resgatado!"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รับตราสัญลักษณ์แล้ว!"
+          }
         }
       }
     },
@@ -1873,6 +1993,12 @@
             "state" : "translated",
             "value" : "分享前"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ก่อนแชร์"
+          }
         }
       }
     },
@@ -1960,6 +2086,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "插入空白頁後，頁面順序、尺寸、旋轉角度、選取狀態或空白頁的繪製結果不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blank insertion did not match the expected order, dimensions, rotation, selection or blank rendering."
           }
         }
       }
@@ -2056,6 +2188,12 @@
             "state" : "translated",
             "value" : "Apoiador Bronze"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้สนับสนุน Bronze"
+          }
         }
       }
     },
@@ -2143,6 +2281,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "青銅贊助"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิป Bronze"
           }
         }
       }
@@ -2232,6 +2376,12 @@
             "state" : "machine_translated",
             "value" : "青銅、白銀與黃金支持者圖示是選購的非消耗型購買項目。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนผู้สนับสนุน Bronze, Silver และ Gold เป็นการซื้อแบบไม่สิ้นเปลืองตามความสมัครใจ"
+          }
         }
       }
     },
@@ -2319,6 +2469,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "瀏覽範例PDF"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูไฟล์ PDF ตัวอย่าง"
           }
         }
       }
@@ -2408,6 +2564,12 @@
             "state" : "machine_translated",
             "value" : "組建版本"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บิลด์"
+          }
         }
       }
     },
@@ -2495,6 +2657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "按鈕顯示"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแสดงผลปุ่ม"
           }
         }
       }
@@ -2584,6 +2752,12 @@
             "state" : "translated",
             "value" : "取消"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิก"
+          }
         }
       }
     },
@@ -2671,6 +2845,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取消測試"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิกการทดสอบ"
           }
         }
       }
@@ -2760,6 +2940,12 @@
             "state" : "translated",
             "value" : "已取消"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิกแล้ว"
+          }
         }
       }
     },
@@ -2847,6 +3033,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已取消：%lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิก: %lld"
           }
         }
       }
@@ -2936,6 +3128,12 @@
             "state" : "translated",
             "value" : "無法刪除此項測試的資料。清理測試工作區時會再試一次。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Case test data could not be deleted. Final workspace cleanup will retry."
+          }
         }
       }
     },
@@ -3023,6 +3221,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "目錄提供者：%@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แคตตาล็อกโดย %@"
           }
         }
       }
@@ -3112,6 +3316,12 @@
             "state" : "machine_translated",
             "value" : "CC BY 4.0授權條款"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สัญญาอนุญาต CC BY 4.0"
+          }
         }
       }
     },
@@ -3199,6 +3409,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "選擇PDF以排列、旋轉或移除頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกไฟล์ PDF เพื่อจัดเรียง หมุน หรือลบหน้า"
           }
         }
       }
@@ -3288,6 +3504,12 @@
             "state" : "machine_translated",
             "value" : "請清楚註明是否進行了任何變更。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ระบุให้ชัดเจนหากมีการดัดแปลงแก้ไข"
+          }
         }
       }
     },
@@ -3375,6 +3597,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "關閉"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิด"
           }
         }
       }
@@ -3471,6 +3699,12 @@
             "state" : "translated",
             "value" : "Distintivo comemorativo resgatado: %@"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รับตราสัญลักษณ์ที่ระลึกแล้ว: %@"
+          }
         }
       }
     },
@@ -3566,6 +3800,12 @@
             "state" : "translated",
             "value" : "Distintivos comemorativos"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตราสัญลักษณ์ที่ระลึก"
+          }
         }
       }
     },
@@ -3660,6 +3900,12 @@
             "state" : "translated",
             "value" : "已完成：%1$lld / %2$lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสร็จสิ้น: %lld / %lld"
+          }
         }
       }
     },
@@ -3747,6 +3993,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "確認密碼"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยืนยันรหัสผ่าน"
           }
         }
       }
@@ -3842,6 +4094,12 @@
             "state" : "machine_translated",
             "value" : "正在轉換影像：%1$lld / %2$lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังแปลงรูปภาพ: %lld / %lld"
+          }
         }
       }
     },
@@ -3929,6 +4187,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "已複製"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกแล้ว"
           }
         }
       }
@@ -4018,6 +4282,12 @@
             "state" : "machine_translated",
             "value" : "複製記錄"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกบันทึก"
+          }
         }
       }
     },
@@ -4105,6 +4375,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "複製報告"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกรายงาน"
           }
         }
       }
@@ -4194,6 +4470,12 @@
             "state" : "machine_translated",
             "value" : "複製結果"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกผลลัพธ์"
+          }
         }
       }
     },
@@ -4281,6 +4563,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "著作權"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลิขสิทธิ์"
           }
         }
       }
@@ -4370,6 +4658,12 @@
             "state" : "machine_translated",
             "value" : "無法載入支持選項。請稍後再試。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถโหลดตัวเลือกการสนับสนุนได้ โปรดลองใหม่ภายหลัง"
+          }
         }
       }
     },
@@ -4457,6 +4751,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "無法驗證購買項目。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถยืนยันการซื้อได้"
           }
         }
       }
@@ -4546,6 +4846,12 @@
             "state" : "machine_translated",
             "value" : "CPU運算"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การคำนวณ CPU"
+          }
         }
       }
     },
@@ -4633,6 +4939,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "已建立並掃描16 MB的資料（總和檢查碼：%llu）"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างและสแกนข้อมูล 16 MB (checksum: %llu)"
           }
         }
       }
@@ -4722,6 +5034,12 @@
             "state" : "translated",
             "value" : "建立日期"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วันที่สร้าง"
+          }
         }
       }
     },
@@ -4809,6 +5127,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "請標示作品名稱及作者Komairo Hiyori。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้เครดิตชื่อผลงานและผู้แต่ง Komairo Hiyori"
           }
         }
       }
@@ -4898,6 +5222,12 @@
             "state" : "translated",
             "value" : "均勻裁切所選頁面的四周邊距。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดขอบขาวรอบหน้าที่เลือกอย่างสม่ำเสมอ"
+          }
         }
       }
     },
@@ -4986,6 +5316,12 @@
             "state" : "translated",
             "value" : "裁剪邊距"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดขอบหน้า"
+          }
         }
       }
     },
@@ -5073,6 +5409,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "裁剪邊距…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดขอบหน้า…"
           }
         }
       }
@@ -5163,6 +5505,12 @@
             "state" : "translated",
             "value" : "裁切..."
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดขอบ..."
+          }
         }
       }
     },
@@ -5250,6 +5598,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在「設定」>「選項」中自訂縮圖尺寸（S、M、L）與按鈕顯示樣式。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปรับขนาดภาพย่อ (S, M, L) และรูปแบบปุ่มได้ที่ การตั้งค่า > ตัวเลือก"
           }
         }
       }
@@ -5346,6 +5700,12 @@
             "state" : "translated",
             "value" : "Padrão"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค่าเริ่มต้น"
+          }
         }
       }
     },
@@ -5433,6 +5793,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบ"
           }
         }
       }
@@ -5522,6 +5888,12 @@
             "state" : "machine_translated",
             "value" : "要從此裝置刪除「%@」嗎？"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบ %@ ออกจากอุปกรณ์นี้หรือไม่?"
+          }
         }
       }
     },
@@ -5609,6 +5981,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "要刪除範例PDF嗎？"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบไฟล์ PDF ตัวอย่างหรือไม่?"
           }
         }
       }
@@ -5698,6 +6076,12 @@
             "state" : "translated",
             "value" : "刪除已儲存的報告"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบรายงานที่บันทึกไว้"
+          }
         }
       }
     },
@@ -5785,6 +6169,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已刪除選取的 2 頁。其餘 10 頁維持原有順序，並已選取最接近的頁面。測試也確認無法一次刪除所有頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleted two selected pages, preserved the remaining ten in order and selected the nearest page. Deleting all pages was prevented."
           }
         }
       }
@@ -5874,6 +6264,12 @@
             "state" : "machine_translated",
             "value" : "刪除中⋯"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังลบ…"
+          }
         }
       }
     },
@@ -5961,6 +6357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除後保留的頁面、選取狀態或防止刪除所有頁面的機制不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deletion did not match the expected remaining pages, selection or all-page deletion protection."
           }
         }
       }
@@ -6050,6 +6452,12 @@
             "state" : "translated",
             "value" : "降冪"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มากไปน้อย"
+          }
         }
       }
     },
@@ -6137,6 +6545,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "取消全選"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิกการเลือกทั้งหมด"
           }
         }
       }
@@ -6226,6 +6640,12 @@
             "state" : "machine_translated",
             "value" : "詳細資訊"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายละเอียด"
+          }
         }
       }
     },
@@ -6313,6 +6733,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "裝置"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อุปกรณ์"
           }
         }
       }
@@ -6402,6 +6828,12 @@
             "state" : "translated",
             "value" : "診斷問題報告"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายงานข้อผิดพลาดการวินิจฉัย"
+          }
         }
       }
     },
@@ -6489,6 +6921,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "使用App時，診斷事件會顯示在這裡。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เหตุการณ์การวินิจฉัยจะปรากฏที่นี่ขณะใช้งานแอป"
           }
         }
       }
@@ -6578,6 +7016,12 @@
             "state" : "machine_translated",
             "value" : "診斷記錄"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกการวินิจฉัย"
+          }
         }
       }
     },
@@ -6665,6 +7109,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法儲存或回復診斷結果。在關閉此應用程式前，仍可查看本次診斷結果。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagnostic results could not be saved or restored. Results from this session remain available while the app is open."
           }
         }
       }
@@ -6754,6 +7204,12 @@
             "state" : "translated",
             "value" : "診斷"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การวินิจฉัย"
+          }
         }
       }
     },
@@ -6841,6 +7297,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "記憶體壓力過高，診斷已停止，其餘測試已略過。請關閉其他應用程式後再試一次。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagnostics stopped because of memory pressure. Remaining tests were skipped. Try again after closing other apps."
           }
         }
       }
@@ -6930,6 +7392,12 @@
             "state" : "translated",
             "value" : "裝置溫度過高，診斷已停止，其餘測試已略過。請等裝置降溫後再試一次。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagnostics stopped because of the device thermal state. Remaining tests were skipped. Let the device cool before trying again."
+          }
         }
       }
     },
@@ -7017,6 +7485,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "單項測試超過時限，診斷已停止，其餘測試已略過。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagnostics stopped because the case exceeded its time limit. Remaining tests were skipped."
           }
         }
       }
@@ -7106,6 +7580,12 @@
             "state" : "translated",
             "value" : "方向"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิศทาง"
+          }
         }
       }
     },
@@ -7193,6 +7673,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "不得暗示作者支持你或你的使用方式。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อย่าระบุในลักษณะที่สื่อว่าผู้แต่งรับรองคุณหรือการใช้งานของคุณ"
           }
         }
       }
@@ -7282,6 +7768,12 @@
             "state" : "machine_translated",
             "value" : "文件"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เอกสาร"
+          }
         }
       }
     },
@@ -7369,6 +7861,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "文件屬性"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คุณสมบัติเอกสาร"
           }
         }
       }
@@ -7458,6 +7956,12 @@
             "state" : "translated",
             "value" : "儲存並重新開啟後，文件屬性或頁面未能保留。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Document properties or pages did not survive saving and reopening."
+          }
         }
       }
     },
@@ -7546,6 +8050,12 @@
             "state" : "machine_translated",
             "value" : "文件"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เอกสาร"
+          }
         }
       }
     },
@@ -7633,6 +8143,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "完成"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสร็จสิ้น"
           }
         }
       }
@@ -7729,6 +8245,12 @@
             "state" : "translated",
             "value" : "Toque duas vezes para ampliar o distintivo"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะสองครั้งเพื่อขยายตราสัญลักษณ์"
+          }
         }
       }
     },
@@ -7822,6 +8344,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點兩下以選取。點兩次或使用動作以預覽。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะสองครั้งเพื่อเลือก แตะสองครั้งซ้ำหรือใช้การทำงานเพื่อดูตัวอย่าง"
           }
         }
       }
@@ -7917,6 +8445,12 @@
             "state" : "translated",
             "value" : "點兩下以縮放。左右滑動以切換頁面。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะสองครั้งเพื่อซูม ปัดซ้ายหรือขวาเพื่อเปลี่ยนหน้า"
+          }
         }
       }
     },
@@ -8006,6 +8540,12 @@
             "state" : "machine_translated",
             "value" : "連續輕點兩下兩次，即可開啟全螢幕預覽。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะสองครั้งซ้ำเพื่อเปิดแสดงตัวอย่างเต็มหน้าจอ"
+          }
         }
       }
     },
@@ -8093,6 +8633,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下載"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดาวน์โหลด"
           }
         }
       }
@@ -8182,6 +8728,12 @@
             "state" : "machine_translated",
             "value" : "要使用行動數據下載嗎？"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดาวน์โหลดโดยใช้ข้อมูลมือถือหรือไม่?"
+          }
         }
       }
     },
@@ -8269,6 +8821,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "已下載"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดาวน์โหลดแล้ว"
           }
         }
       }
@@ -8358,6 +8916,12 @@
             "state" : "translated",
             "value" : "下載中…"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังดาวน์โหลด…"
+          }
         }
       }
     },
@@ -8445,6 +9009,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "複製"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทำซ้ำ"
           }
         }
       }
@@ -8534,6 +9104,12 @@
             "state" : "translated",
             "value" : "已將 2 頁的副本分別插入原頁面之後。全部 14 頁的順序、副本的旋轉角度、選取狀態與繪製內容均符合預期。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duplicated two pages after their originals. All 14 pages, copied rotations, selected duplicates and rendered content matched."
+          }
         }
       }
     },
@@ -8621,6 +9197,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "複製後的頁面順序、旋轉角度、選取狀態或繪製內容不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duplication did not match the expected page order, rotation, selection or rendered content."
           }
         }
       }
@@ -8710,6 +9292,12 @@
             "state" : "machine_translated",
             "value" : "每個支持者圖示只需購買一次，即可永久使用。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนผู้สนับสนุนแต่ละรายการซื้อเพียงครั้งเดียวและใช้งานได้ถาวร"
+          }
         }
       }
     },
@@ -8797,6 +9385,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "編輯頁面"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แก้ไขหน้า"
           }
         }
       }
@@ -8886,6 +9480,12 @@
             "state" : "translated",
             "value" : "耗時：%lld s"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เวลาที่ใช้: %lld วินาที"
+          }
         }
       }
     },
@@ -8974,6 +9574,12 @@
             "state" : "machine_translated",
             "value" : "輸入兩次新的檢視密碼。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กรอกรหัสผ่านสำหรับเปิดอ่านใหม่สองครั้ง"
+          }
         }
       }
     },
@@ -9061,6 +9667,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "輸入開啟此PDF所需的密碼。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กรอกรหัสผ่านที่จำเป็นเพื่อเปิดไฟล์ PDF นี้"
           }
         }
       }
@@ -9156,6 +9768,12 @@
             "state" : "translated",
             "value" : "從第1話開始"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนที่ 1 ก่อน"
+          }
         }
       }
     },
@@ -9243,6 +9861,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "對頁顯示"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าคู่"
           }
         }
       }
@@ -9332,6 +9956,12 @@
             "state" : "machine_translated",
             "value" : "對頁顯示，啟用捲動"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าคู่ (เลื่อนต่อเนื่อง)"
+          }
         }
       }
     },
@@ -9419,6 +10049,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "對頁顯示，顯示封面"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าคู่พร้อมหน้าปก"
           }
         }
       }
@@ -9508,6 +10144,12 @@
             "state" : "machine_translated",
             "value" : "對頁顯示，顯示封面，啟用捲動"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าคู่พร้อมหน้าปก (เลื่อนต่อเนื่อง)"
+          }
         }
       }
     },
@@ -9595,6 +10237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "失敗"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้มเหลว"
           }
         }
       }
@@ -9684,6 +10332,12 @@
             "state" : "translated",
             "value" : "失敗：%lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้มเหลว: %lld"
+          }
         }
       }
     },
@@ -9771,6 +10425,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "檔案名稱"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อไฟล์"
           }
         }
       }
@@ -9860,6 +10520,12 @@
             "state" : "translated",
             "value" : "格式"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปแบบ"
+          }
         }
       }
     },
@@ -9947,6 +10613,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已在此裝置上產生 8 張 1024 × 1024 的灰階影像。儲存前後均繪製了所有頁面，並檢查了每頁 16 個取樣點的亮度。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generated eight 1024 × 1024 grayscale images on this device. Rendered every page before and after saving and verified 16 brightness samples per page."
           }
         }
       }
@@ -10036,6 +10708,12 @@
             "state" : "translated",
             "value" : "轉換含測試影像的資料夾"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generated Image Folder Conversion"
+          }
         }
       }
     },
@@ -10123,6 +10801,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已產生 3 張 TIFF 影像，並透過影像匯入功能進行轉換。儲存並重新開啟兩份 PDF 後，已確認自然遞增與遞減排序、依 EXIF 資訊旋轉後的頁面尺寸，以及繪製後的亮度。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generated three TIFF images and converted them with the image import service. Verified natural ascending and descending order, EXIF-rotated page dimensions, and rendered brightness after saving and reopening both PDFs."
           }
         }
       }
@@ -10236,6 +10920,12 @@
             "state" : "translated",
             "value" : "已產生、載入並輸出 %lld 頁（%@）"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generated, loaded, and exported %lld pages (%@)"
+          }
         }
       }
     },
@@ -10323,6 +11013,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已產生、儲存並重新開啟一份 12 頁的 PDF。頁數及頁面尺寸均符合預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generated, saved and reopened a 12-page PDF. Page count and page sizes matched."
           }
         }
       }
@@ -10419,6 +11115,12 @@
             "state" : "translated",
             "value" : "Apoiador Ouro"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้สนับสนุน Gold"
+          }
         }
       }
     },
@@ -10506,6 +11208,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "黃金贊助"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิป Gold"
           }
         }
       }
@@ -10595,6 +11303,12 @@
             "state" : "translated",
             "value" : "說明"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วิธีใช้"
+          }
         }
       }
     },
@@ -10682,6 +11396,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖示與文字"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนและข้อความ"
           }
         }
       }
@@ -10771,6 +11491,12 @@
             "state" : "translated",
             "value" : "僅圖示"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนเท่านั้น"
+          }
         }
       }
     },
@@ -10859,6 +11585,12 @@
             "state" : "translated",
             "value" : "無法確認有足夠的可用儲存空間，影像轉換測試已略過或停止。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image conversion test skipped or stopped because sufficient available storage could not be confirmed."
+          }
         }
       }
     },
@@ -10946,6 +11678,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "此檔案夾內的影像將依下方順序轉換成PDF頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปภาพที่อยู่ในโฟลเดอร์นี้จะถูกสร้างเป็นหน้า PDF ตามลำดับด้านล่าง"
           }
         }
       }
@@ -11059,6 +11797,12 @@
             "state" : "translated",
             "value" : "影像數量：%lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปภาพ: %lld"
+          }
         }
       }
     },
@@ -11146,6 +11890,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "輸入為PDF"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำเข้าเป็น PDF"
           }
         }
       }
@@ -11235,6 +11985,12 @@
             "state" : "machine_translated",
             "value" : "輸入影像"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำเข้ารูปภาพ"
+          }
         }
       }
     },
@@ -11322,6 +12078,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "請註明原始來源並附上授權條款的連結。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แนบแหล่งที่มาต้นฉบับและลิงก์ไปยังสัญญาอนุญาต"
           }
         }
       }
@@ -11411,6 +12173,12 @@
             "state" : "machine_translated",
             "value" : "在後方插入空白頁"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แทรกหน้าว่างด้านหลัง"
+          }
         }
       }
     },
@@ -11498,6 +12266,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "在前方插入空白頁"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แทรกหน้าว่างด้านหน้า"
           }
         }
       }
@@ -11587,6 +12361,12 @@
             "state" : "machine_translated",
             "value" : "插入PDF"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แทรก PDF"
+          }
         }
       }
     },
@@ -11674,6 +12454,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "在後方插入相同大小的空白頁"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แทรกหน้าว่างขนาดเท่ากันด้านหลัง"
           }
         }
       }
@@ -11764,6 +12550,12 @@
             "state" : "translated",
             "value" : "在前方插入相同尺寸的空白頁"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insert Same-Size Blank Page Before"
+          }
         }
       }
     },
@@ -11851,6 +12643,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已分別在不同文件中，於選取的 2 頁前方和後方插入空白頁。全部 14 頁的順序、尺寸、旋轉角度、選取狀態與空白頁的繪製結果均符合預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserted blank pages before and after two selected pages in separate documents. All 14 pages, dimensions, rotations, selection and blank rendering matched."
           }
         }
       }
@@ -11940,6 +12738,12 @@
             "state" : "translated",
             "value" : "反向選取"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับการเลือก"
+          }
         }
       }
     },
@@ -12027,6 +12831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "反向選取以快速切換所選頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กลับการเลือกเพื่อสลับหน้าที่เลือกอย่างรวดเร็ว"
           }
         }
       }
@@ -12116,6 +12926,12 @@
             "state" : "translated",
             "value" : "獨立診斷記錄儲存區"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่เก็บบันทึกการวินิจฉัยแบบแยกส่วน"
+          }
         }
       }
     },
@@ -12200,6 +13016,12 @@
           }
         },
         "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JSON"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "JSON"
@@ -12292,6 +13114,12 @@
             "state" : "machine_translated",
             "value" : "關鍵字，以逗號分隔"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำสำคัญ คั่นด้วยจุลภาค"
+          }
         }
       }
     },
@@ -12379,6 +13207,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "語言"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาษา"
           }
         }
       }
@@ -12468,6 +13302,12 @@
             "state" : "translated",
             "value" : "大 (L)"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใหญ่ (L)"
+          }
         }
       }
     },
@@ -12556,6 +13396,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "大額支持"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สนับสนุนระดับใหญ่"
           }
         }
       }
@@ -12651,6 +13497,12 @@
             "state" : "translated",
             "value" : "從最新話開始"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนล่าสุดก่อน"
+          }
         }
       }
     },
@@ -12738,6 +13590,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "垂直分割 (左右)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ้าย / ขวา (ตัดแนวตั้ง)"
           }
         }
       }
@@ -12827,6 +13685,12 @@
             "state" : "machine_translated",
             "value" : "從左至右"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ้ายไปขวา"
+          }
         }
       }
     },
@@ -12914,6 +13778,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "授權條款"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สัญญาอนุญาต"
           }
         }
       }
@@ -13003,6 +13873,12 @@
             "state" : "machine_translated",
             "value" : "列表"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการ"
+          }
         }
       }
     },
@@ -13090,6 +13966,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法確認有足夠的可用儲存空間，記錄儲存測試已略過或停止。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log store test skipped or stopped because sufficient available storage could not be confirmed."
           }
         }
       }
@@ -13179,6 +14061,12 @@
             "state" : "machine_translated",
             "value" : "記錄"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก"
+          }
         }
       }
     },
@@ -13266,6 +14154,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "記錄不包含檔案名稱、檔案內容、文件中繼資料或密碼。超過14天的記錄會自動刪除。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกไม่รวมชื่อไฟล์ เนื้อหาไฟล์ เมตาดาต้าเอกสาร หรือรหัสผ่าน รายการที่เก่ากว่า 14 วันจะถูกลบอัตโนมัติ"
           }
         }
       }
@@ -13355,6 +14249,12 @@
             "state" : "machine_translated",
             "value" : "記錄只保留在此裝置上，不包含個人資料或PDF內容，並會在14天後刪除。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกจะอยู่บนอุปกรณ์นี้เท่านั้น ไม่รวมข้อมูลส่วนบุคคลและเนื้อหา PDF และจะถูกลบหลัง 14 วัน"
+          }
         }
       }
     },
@@ -13443,6 +14343,12 @@
             "state" : "translated",
             "value" : "記錄只保留在此裝置上。此應用程式沒有對外傳送記錄的功能。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกจะอยู่บนอุปกรณ์นี้เท่านั้น แอปนี้ไม่มีฟังก์ชันส่งบันทึกออกภายนอก"
+          }
         }
       }
     },
@@ -13527,6 +14433,12 @@
           }
         },
         "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac"
@@ -13620,6 +14532,12 @@
             "state" : "translated",
             "value" : "配合螢幕方向"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตามการวางแนวหน้าจอ"
+          }
         }
       }
     },
@@ -13707,6 +14625,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "測量執行一組固定整數運算所需的時間。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วัดความเร็วชุดการคำนวณจำนวนเต็มแบบคงที่"
           }
         }
       }
@@ -13796,6 +14720,12 @@
             "state" : "translated",
             "value" : "測量建立及掃描 16 MB 資料緩衝區所需的時間。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วัดการสร้างและสแกนบัฟเฟอร์ข้อมูลขนาด 16 MB"
+          }
         }
       }
     },
@@ -13884,6 +14814,12 @@
             "state" : "translated",
             "value" : "測量產生、載入及輸出 100 頁 PDF 所需的時間。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วัดการสร้าง โหลด และส่งออกไฟล์ PDF ขนาด 100 หน้า"
+          }
         }
       }
     },
@@ -13971,6 +14907,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "中 (M)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กลาง (M)"
           }
         }
       }
@@ -14061,6 +15003,12 @@
             "state" : "machine_translated",
             "value" : "中額支持"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สนับสนุนระดับกลาง"
+          }
         }
       }
     },
@@ -14148,6 +15096,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "記憶體處理"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การประมวลผลหน่วยความจำ"
           }
         }
       }
@@ -14237,6 +15191,12 @@
             "state" : "translated",
             "value" : "修改日期"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วันที่แก้ไข"
+          }
         }
       }
     },
@@ -14325,6 +15285,12 @@
             "state" : "machine_translated",
             "value" : "向前移"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายไปข้างหน้า"
+          }
         }
       }
     },
@@ -14412,6 +15378,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "向後移"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายไปข้างหลัง"
           }
         }
       }
@@ -14502,6 +15474,12 @@
             "state" : "translated",
             "value" : "將所選頁面移到開頭"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Selected Pages to Beginning"
+          }
         }
       }
     },
@@ -14591,6 +15569,12 @@
             "state" : "translated",
             "value" : "將所選頁面移到結尾"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายหน้าที่เลือกไปท้ายสุด"
+          }
         }
       }
     },
@@ -14678,6 +15662,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "移到開頭"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายไปหน้าแรก"
           }
         }
       }
@@ -14767,6 +15757,12 @@
             "state" : "machine_translated",
             "value" : "移到結尾"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายไปหน้าสุดท้าย"
+          }
         }
       }
     },
@@ -14854,6 +15850,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "名稱"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อ"
           }
         }
       }
@@ -14943,6 +15945,12 @@
             "state" : "machine_translated",
             "value" : "新密碼"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่านใหม่"
+          }
         }
       }
     },
@@ -15030,6 +16038,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下一頁"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าถัดไป"
           }
         }
       }
@@ -15119,6 +16133,12 @@
             "state" : "translated",
             "value" : "上次診斷中斷前，沒有已完成的結果可供查看。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No completed result was saved before the diagnostic run was interrupted."
+          }
         }
       }
     },
@@ -15206,6 +16226,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有影像"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีรูปภาพ"
           }
         }
       }
@@ -15295,6 +16321,12 @@
             "state" : "translated",
             "value" : "沒有記錄"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีบันทึก"
+          }
         }
       }
     },
@@ -15382,6 +16414,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚未選取頁面"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้เลือกหน้า"
           }
         }
       }
@@ -15471,6 +16509,12 @@
             "state" : "machine_translated",
             "value" : "未選取頁面"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้เลือกหน้า"
+          }
         }
       }
     },
@@ -15558,6 +16602,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "未開啟PDF"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้เปิดไฟล์ PDF"
           }
         }
       }
@@ -15647,6 +16697,12 @@
             "state" : "machine_translated",
             "value" : "找不到可回復的購買項目。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบรายการซื้อที่สามารถกู้คืนได้"
+          }
         }
       }
     },
@@ -15734,6 +16790,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此檔案夾內沒有支援的影像檔案。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบรูปภาพที่รองรับในโฟลเดอร์นี้"
           }
         }
       }
@@ -15824,6 +16886,12 @@
             "state" : "translated",
             "value" : "尚未購買支持者圖示"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้ซื้อไอคอนผู้สนับสนุน"
+          }
         }
       }
     },
@@ -15911,6 +16979,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未執行"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้ทดสอบ"
           }
         }
       }
@@ -16000,6 +17074,12 @@
             "state" : "translated",
             "value" : "測試已取消，因此未執行此項測試。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not run because the test run was cancelled."
+          }
         }
       }
     },
@@ -16087,6 +17167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未執行：%lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้ทดสอบ: %lld"
           }
         }
       }
@@ -16181,6 +17267,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未選取"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ได้เลือก"
           }
         }
       }
@@ -16277,6 +17369,12 @@
             "state" : "translated",
             "value" : "Distintivo oficial Tameshibu Koyomi comemorando o lançamento"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตราสัญลักษณ์ Tameshibu Koyomi อย่างเป็นทางการฉลองการเปิดตัว"
+          }
         }
       }
     },
@@ -16364,6 +17462,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "好"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตกลง"
           }
         }
       }
@@ -16453,6 +17557,12 @@
             "state" : "translated",
             "value" : "單欄"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หนึ่งคอลัมน์"
+          }
         }
       }
     },
@@ -16540,6 +17650,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด"
           }
         }
       }
@@ -16629,6 +17745,12 @@
             "state" : "machine_translated",
             "value" : "開啟PDF"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดไฟล์ PDF"
+          }
         }
       }
     },
@@ -16717,6 +17839,12 @@
             "state" : "machine_translated",
             "value" : "開啟PDF以檢視其頁面。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดไฟล์ PDF เพื่อดูหน้าเอกสาร"
+          }
         }
       }
     },
@@ -16804,6 +17932,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "從「設定」開啟「診斷」，即可在此裝置上執行效能測試。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดการวินิจฉัยจากการตั้งค่าเพื่อเรียกใช้การทดสอบประสิทธิภาพบนอุปกรณ์"
           }
         }
       }
@@ -16894,6 +18028,12 @@
             "state" : "translated",
             "value" : "開啟檔案夾"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดโฟลเดอร์"
+          }
         }
       }
     },
@@ -16981,6 +18121,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟影像檔案夾"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดโฟลเดอร์รูปภาพ"
           }
         }
       }
@@ -17071,6 +18217,12 @@
             "state" : "translated",
             "value" : "開啟受密碼保護的 PDF"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด PDF ที่ป้องกันด้วยรหัสผ่าน"
+          }
         }
       }
     },
@@ -17158,6 +18310,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "開啟PDF"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด PDF"
           }
         }
       }
@@ -17248,6 +18406,12 @@
             "state" : "translated",
             "value" : "開啟 PDF 以編輯"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด PDF เพื่อแก้ไข"
+          }
         }
       }
     },
@@ -17335,6 +18499,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "開啟原始來源"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแหล่งที่มาต้นฉบับ"
           }
         }
       }
@@ -17425,6 +18595,12 @@
             "state" : "machine_translated",
             "value" : "開啟「版本資訊」，即可在裝置上執行效能測試。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดข้อมูลเวอร์ชันเพื่อเรียกใช้การทดสอบประสิทธิภาพบนอุปกรณ์"
+          }
         }
       }
     },
@@ -17513,6 +18689,12 @@
             "state" : "machine_translated",
             "value" : "不儲存並開啟"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดโดยไม่บันทึก"
+          }
         }
       }
     },
@@ -17600,6 +18782,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "開啟範例時會先顯示CC BY 4.0授權資訊。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเปิดไฟล์ตัวอย่างจะแสดงข้อมูลสัญญาอนุญาต CC BY 4.0 ก่อน"
           }
         }
       }
@@ -17690,6 +18878,12 @@
             "state" : "translated",
             "value" : "自願單次支持"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสนับสนุนครั้งเดียวแบบสมัครใจ"
+          }
         }
       }
     },
@@ -17777,6 +18971,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選項"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวเลือก"
           }
         }
       }
@@ -17866,6 +19066,12 @@
             "state" : "translated",
             "value" : "選項…"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวเลือก…"
+          }
         }
       }
     },
@@ -17953,6 +19159,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "排序"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลำดับ"
           }
         }
       }
@@ -18042,6 +19254,12 @@
             "state" : "translated",
             "value" : "OS"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ระบบปฏิบัติการ"
+          }
         }
       }
     },
@@ -18130,6 +19348,12 @@
             "state" : "machine_translated",
             "value" : "概要"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพรวม"
+          }
         }
       }
     },
@@ -18217,6 +19441,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "第%lld頁"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้า %lld"
           }
         }
       }
@@ -18312,6 +19542,12 @@
             "state" : "translated",
             "value" : "第 %lld / %lld 頁"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้า %lld / %lld"
+          }
         }
       }
     },
@@ -18406,6 +19642,12 @@
             "state" : "translated",
             "value" : "第 %1$lld 頁，共 %2$lld 頁"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้า %lld จาก %lld"
+          }
         }
       }
     },
@@ -18495,6 +19737,12 @@
             "state" : "translated",
             "value" : "頁數"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จำนวนหน้า"
+          }
         }
       }
     },
@@ -18582,6 +19830,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "頁面顯示"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแสดงผลหน้า"
           }
         }
       }
@@ -18671,6 +19925,12 @@
             "state" : "translated",
             "value" : "頁面佈局"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปแบบหน้า"
+          }
         }
       }
     },
@@ -18758,6 +20018,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "移動後的頁面順序、頁數或選取狀態不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page movement did not match the expected order, page count or selection."
           }
         }
       }
@@ -18848,6 +20114,12 @@
             "state" : "translated",
             "value" : "頁面預覽"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวอย่างหน้า"
+          }
         }
       }
     },
@@ -18935,6 +20207,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "頁面"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้า"
           }
         }
       }
@@ -19030,6 +20308,12 @@
             "state" : "translated",
             "value" : "頁數：%1$lld。輸入：%2$lld 位元組，輸出：%3$lld 位元組。產生：%4$@ ms，開啟與驗證：%5$@ ms，寫入：%6$@ ms，重新開啟與驗證：%7$@ ms。頁數及頁面尺寸均符合預期。各項耗時僅供參考，通過與否不以時間為準。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages: %1$lld. Input: %2$lld bytes; output: %3$lld bytes. Generation: %4$@ ms; opening and validation: %5$@ ms; writing: %6$@ ms; reopening and validation: %7$@ ms. Page counts and sizes matched. Times are reference measurements, not pass/fail thresholds."
+          }
         }
       }
     },
@@ -19117,6 +20401,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通過"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผ่าน"
           }
         }
       }
@@ -19206,6 +20496,12 @@
             "state" : "translated",
             "value" : "通過：%lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผ่าน: %lld"
+          }
         }
       }
     },
@@ -19293,6 +20589,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "密碼"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่าน"
           }
         }
       }
@@ -19383,6 +20685,12 @@
             "state" : "translated",
             "value" : "受密碼保護"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้องกันด้วยรหัสผ่าน"
+          }
         }
       }
     },
@@ -19472,6 +20780,12 @@
             "state" : "translated",
             "value" : "密碼保護"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การป้องกันด้วยรหัสผ่าน"
+          }
         }
       }
     },
@@ -19560,6 +20874,12 @@
             "state" : "translated",
             "value" : "需要密碼"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต้องใช้รหัสผ่าน"
+          }
         }
       }
     },
@@ -19647,6 +20967,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 空白頁插入"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแทรกหน้าว่าง PDF"
           }
         }
       }
@@ -19737,6 +21063,12 @@
             "state" : "translated",
             "value" : "PDF 文件"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เอกสาร PDF"
+          }
         }
       }
     },
@@ -19824,6 +21156,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 文件屬性"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คุณสมบัติเอกสาร PDF"
           }
         }
       }
@@ -19913,6 +21251,12 @@
             "state" : "translated",
             "value" : "儲存並重新開啟已編輯的 PDF"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การบันทึกและเปิดไฟล์ PDF ที่แก้ไขใหม่"
+          }
         }
       }
     },
@@ -20001,6 +21345,12 @@
             "state" : "translated",
             "value" : "產生並重新開啟 PDF"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสร้างและเปิดไฟล์ PDF ใหม่"
+          }
         }
       }
     },
@@ -20088,6 +21438,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 影像載入測試"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทดสอบโหลดรูปภาพ PDF"
           }
         }
       }
@@ -20178,6 +21534,12 @@
             "state" : "translated",
             "value" : "PDF 資訊"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อมูล PDF"
+          }
         }
       }
     },
@@ -20265,6 +21627,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 載入測試：%lld 頁"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทดสอบโหลด PDF: %lld หน้า"
           }
         }
       }
@@ -20354,6 +21722,12 @@
             "state" : "translated",
             "value" : "PDF 頁面刪除"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การลบหน้า PDF"
+          }
         }
       }
     },
@@ -20441,6 +21815,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 頁面複製"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทำซ้ำหน้า PDF"
           }
         }
       }
@@ -20530,6 +21910,12 @@
             "state" : "translated",
             "value" : "PDF 頁面移動"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การย้ายหน้า PDF"
+          }
         }
       }
     },
@@ -20617,6 +22003,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 頁面旋轉"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การหมุนหน้า PDF"
           }
         }
       }
@@ -20706,6 +22098,12 @@
             "state" : "translated",
             "value" : "PDF 密碼保護"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การป้องกันด้วยรหัสผ่าน PDF"
+          }
         }
       }
     },
@@ -20793,6 +22191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 的密碼保護、解鎖、頁面內容或解除保護的結果不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF password protection, unlocking, page content or protection removal did not match expectations."
           }
         }
       }
@@ -20883,6 +22287,12 @@
             "state" : "machine_translated",
             "value" : "PDF預覽"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวอย่าง PDF"
+          }
         }
       }
     },
@@ -20970,6 +22380,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 隨機編輯"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแก้ไข PDF แบบสุ่ม"
           }
         }
       }
@@ -21059,6 +22475,12 @@
             "state" : "translated",
             "value" : "無法確認可用儲存空間，已略過 PDF 測試。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF test skipped because available storage could not be determined."
+          }
         }
       }
     },
@@ -21146,6 +22568,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "可用儲存空間不足，已略過 PDF 測試。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF test skipped because there is not enough available storage."
           }
         }
       }
@@ -21235,6 +22663,12 @@
             "state" : "translated",
             "value" : "測試期間可用儲存空間有變動，PDF 測試已停止。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF test stopped because available storage changed during the test."
+          }
         }
       }
     },
@@ -21322,6 +22756,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 還原與重做"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเลิกทำและทำซ้ำ PDF"
           }
         }
       }
@@ -21411,6 +22851,12 @@
             "state" : "translated",
             "value" : "PDF 版本"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เวอร์ชัน PDF"
+          }
         }
       }
     },
@@ -21498,6 +22944,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 工作流程"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขั้นตอนการทำงาน PDF"
           }
         }
       }
@@ -21587,6 +23039,12 @@
             "state" : "translated",
             "value" : "擱置中"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รอดำเนินการ"
+          }
         }
       }
     },
@@ -21674,6 +23132,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "效能測試"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทดสอบประสิทธิภาพ"
           }
         }
       }
@@ -21764,6 +23228,12 @@
             "state" : "translated",
             "value" : "永久解鎖銅牌支持者圖示。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanently unlock the Bronze supporter icon."
+          }
         }
       }
     },
@@ -21852,6 +23322,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "永久解鎖金牌支持者圖示。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanently unlock the Gold supporter icon."
           }
         }
       }
@@ -21942,6 +23418,12 @@
             "state" : "translated",
             "value" : "永久解鎖銀牌支持者圖示。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanently unlock the Silver supporter icon."
+          }
         }
       }
     },
@@ -22029,6 +23511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開合捏合或連點兩下可在1倍至5倍之間縮放。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จีบนิ้วหรือแตะสองครั้งเพื่อซูม 1x ถึง 5x"
           }
         }
       }
@@ -22124,6 +23612,12 @@
             "state" : "translated",
             "value" : "預覽"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงตัวอย่าง"
+          }
         }
       }
     },
@@ -22211,6 +23705,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預覽與檢視"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแสดงตัวอย่างและการดู"
           }
         }
       }
@@ -22300,6 +23800,12 @@
             "state" : "translated",
             "value" : "上一頁"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าก่อนหน้า"
+          }
         }
       }
     },
@@ -22387,6 +23893,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "屬性"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คุณสมบัติ"
           }
         }
       }
@@ -22476,6 +23988,12 @@
             "state" : "translated",
             "value" : "受保護的 PDF 拒絕了錯誤密碼，並可用測試密碼開啟。全部 12 頁均符合預期。解除保護後，產生了無需密碼即可開啟的 PDF。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protected PDF rejected an incorrect password and opened with the test password. All 12 pages matched; removing protection produced an unlocked PDF."
+          }
         }
       }
     },
@@ -22563,6 +24081,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "購買待處理"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การซื้อรอดำเนินการ"
           }
         }
       }
@@ -22652,6 +24176,12 @@
             "state" : "machine_translated",
             "value" : "已購買"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซื้อแล้ว"
+          }
         }
       }
     },
@@ -22739,6 +24269,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "無法回復購買項目。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถกู้คืนการซื้อได้"
           }
         }
       }
@@ -22834,6 +24370,12 @@
             "state" : "translated",
             "value" : "隨機編輯在第 %1$lld 步的結果不符預期，隨機種子為 %2$@。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Random editing mismatch at step %1$lld, seed %2$@."
+          }
         }
       }
     },
@@ -22928,6 +24470,12 @@
             "state" : "translated",
             "value" : "隨機編輯在第 %1$lld 步的結果不符預期，隨機種子為 %2$llu。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Random editing mismatch at step %1$lld, seed %2$llu."
+          }
         }
       }
     },
@@ -23015,6 +24563,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "閱讀 %@ 授權條款全文"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อ่านสัญญาอนุญาต %@ ฉบับเต็ม"
           }
         }
       }
@@ -23105,6 +24659,12 @@
             "state" : "translated",
             "value" : "閱讀方向"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิศทางการอ่าน"
+          }
         }
       }
     },
@@ -23192,6 +24752,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在讀取檔案夾…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังอ่านโฟลเดอร์…"
           }
         }
       }
@@ -23281,6 +24847,12 @@
             "state" : "translated",
             "value" : "重做"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทำซ้ำ"
+          }
         }
       }
     },
@@ -23368,6 +24940,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新整理"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเฟรช"
           }
         }
       }
@@ -23464,6 +25042,12 @@
             "state" : "translated",
             "value" : "Distintivo Koyomi comemorativo de lançamento"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตราโคโยมิที่ระลึกการเปิดตัว"
+          }
         }
       }
     },
@@ -23551,6 +25135,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "移除密碼"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบรหัสผ่าน"
           }
         }
       }
@@ -23641,6 +25231,12 @@
             "state" : "translated",
             "value" : "解除密碼保護"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบการป้องกันด้วยรหัสผ่าน"
+          }
         }
       }
     },
@@ -23728,6 +25324,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "報告預覽"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวอย่างรายงาน"
           }
         }
       }
@@ -23817,6 +25419,12 @@
             "state" : "translated",
             "value" : "重設縮放"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเซ็ตการซูม"
+          }
         }
       }
     },
@@ -23904,6 +25512,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "回復購買項目"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กู้คืนการซื้อ"
           }
         }
       }
@@ -23993,6 +25607,12 @@
             "state" : "machine_translated",
             "value" : "正在回復購買項目⋯"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังกู้คืนการซื้อ…"
+          }
         }
       }
     },
@@ -24080,6 +25700,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "結果"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผลลัพธ์"
           }
         }
       }
@@ -24169,6 +25795,12 @@
             "state" : "machine_translated",
             "value" : "反向選取"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับลำดับหน้าที่เลือก"
+          }
         }
       }
     },
@@ -24256,6 +25888,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢視並分享報告"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบและแชร์รายงาน"
           }
         }
       }
@@ -24345,6 +25983,12 @@
             "state" : "translated",
             "value" : "右翻頁（右裝訂）"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เข้าเล่มขวา"
+          }
         }
       }
     },
@@ -24432,6 +26076,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "右側裝訂（含封面）"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เข้าเล่มด้านขวาพร้อมหน้าปก"
           }
         }
       }
@@ -24521,6 +26171,12 @@
             "state" : "machine_translated",
             "value" : "從右至左"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขวาไปซ้าย"
+          }
         }
       }
     },
@@ -24608,6 +26264,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "向左旋轉"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมุนซ้าย"
           }
         }
       }
@@ -24697,6 +26359,12 @@
             "state" : "translated",
             "value" : "向右旋轉"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมุนขวา"
+          }
         }
       }
     },
@@ -24784,6 +26452,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "旋轉後的角度、頁面順序或選取狀態不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotation did not match the expected angles, page order or selection."
           }
         }
       }
@@ -24873,6 +26547,12 @@
             "state" : "translated",
             "value" : "執行"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดำเนินการ"
+          }
         }
       }
     },
@@ -24960,6 +26640,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "執行所有測試"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียกใช้การทดสอบทั้งหมด"
           }
         }
       }
@@ -25049,6 +26735,12 @@
             "state" : "translated",
             "value" : "執行效能測試"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียกใช้การทดสอบประสิทธิภาพ"
+          }
         }
       }
     },
@@ -25136,6 +26828,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "執行測試"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียกใช้การทดสอบ"
           }
         }
       }
@@ -25225,6 +26923,12 @@
             "state" : "translated",
             "value" : "正在執行測試…"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังทดสอบ…"
+          }
         }
       }
     },
@@ -25312,6 +27016,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "範例 PDF"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF ตัวอย่าง"
           }
         }
       }
@@ -25401,6 +27111,12 @@
             "state" : "translated",
             "value" : "儲存"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก"
+          }
         }
       }
     },
@@ -25488,6 +27204,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "儲存並開啟"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกและเปิด"
           }
         }
       }
@@ -25578,6 +27300,12 @@
             "state" : "translated",
             "value" : "儲存 PDF"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก PDF"
+          }
         }
       }
     },
@@ -25667,6 +27395,12 @@
             "state" : "translated",
             "value" : "選擇 PDF 儲存位置"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก PDF ไปยัง"
+          }
         }
       }
     },
@@ -25754,6 +27488,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "儲存所選頁面"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกเฉพาะที่เลือก"
           }
         }
       }
@@ -25843,6 +27583,12 @@
             "state" : "machine_translated",
             "value" : "開啟另一個PDF前要儲存更改嗎？"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกการเปลี่ยนแปลงก่อนเปิดไฟล์ PDF อื่นหรือไม่?"
+          }
         }
       }
     },
@@ -25930,6 +27676,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已儲存並重新開啟 12 頁編輯過的頁面。頁面順序、90 度旋轉、繪製內容及儲存狀態均符合預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved and reopened 12 edited pages. Page order, 90-degree rotations, rendered content and saved state matched."
           }
         }
       }
@@ -26019,6 +27771,12 @@
             "state" : "translated",
             "value" : "已確認儲存並重新開啟後，標題、作者、主旨、關鍵字、從右至左的閱讀方向及雙欄版面均保留。全部 12 頁也完整保留。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved and reopened title, author, subject, keywords, right-to-left reading and two-column layout. All 12 pages were preserved."
+          }
         }
       }
     },
@@ -26107,6 +27865,12 @@
             "state" : "translated",
             "value" : "已儲存的編輯結果中，頁面順序、旋轉角度、繪製內容或儲存狀態不符預期。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved editing results did not match the expected page order, rotations, rendered content or saved state."
+          }
         }
       }
     },
@@ -26194,6 +27958,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "捲動方向"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิศทางการเลื่อน"
           }
         }
       }
@@ -26289,6 +28059,12 @@
             "state" : "translated",
             "value" : "隨機種子：%1$@。以獨立的頁面狀態模型比對驗證了 %2$lld 次旋轉、移動、複製與刪除操作。已儲存並重新開啟 %3$lld 頁，測試期間最多有 %4$lld 頁。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seed: %1$@. Verified %2$lld rotation, movement, duplication and deletion operations against an independent page-state model. Saved and reopened %3$lld pages. Maximum: %4$lld pages."
+          }
         }
       }
     },
@@ -26383,6 +28159,12 @@
             "state" : "translated",
             "value" : "隨機種子：%1$llu。以獨立的頁面狀態模型比對驗證了 %2$lld 次旋轉、移動、複製與刪除操作。已儲存並重新開啟 %3$lld 頁，測試期間最多有 %4$lld 頁。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seed: %1$llu. Verified %2$lld rotation, movement, duplication and deletion operations against an independent page-state model. Saved and reopened %3$lld pages. Maximum: %4$lld pages."
+          }
         }
       }
     },
@@ -26470,6 +28252,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "從文件中選取要預覽的頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกหน้าจากเอกสารเพื่อแสดงตัวอย่าง"
           }
         }
       }
@@ -26559,6 +28347,12 @@
             "state" : "translated",
             "value" : "全選"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกทั้งหมด"
+          }
         }
       }
     },
@@ -26646,6 +28440,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "請選取至少一頁以儲存。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกอย่างน้อยหนึ่งหน้าเพื่อบันทึก"
           }
         }
       }
@@ -26735,6 +28535,12 @@
             "state" : "machine_translated",
             "value" : "請在側邊欄中選取一或多個頁面以預覽。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกหนึ่งหน้าขึ้นไปในแถบด้านข้างเพื่อแสดงตัวอย่าง"
+          }
         }
       }
     },
@@ -26822,6 +28628,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "選取要移動、旋轉、複製或刪除的頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกหน้าเพื่อย้าย หมุน ทำซ้ำ หรือลบ"
           }
         }
       }
@@ -26917,6 +28729,12 @@
             "state" : "translated",
             "value" : "已選取"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกแล้ว"
+          }
         }
       }
     },
@@ -27004,6 +28822,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "所選PDF頁面的預覽"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวอย่างหน้า PDF ที่เลือก"
           }
         }
       }
@@ -27093,6 +28917,12 @@
             "state" : "translated",
             "value" : "設置"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งค่า"
+          }
         }
       }
     },
@@ -27180,6 +29010,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "設定或移除PDF檢視密碼。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งหรือลบรหัสผ่านสำหรับเปิดอ่าน PDF"
           }
         }
       }
@@ -27269,6 +29105,12 @@
             "state" : "machine_translated",
             "value" : "設定密碼"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งรหัสผ่าน"
+          }
         }
       }
     },
@@ -27356,6 +29198,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "設定檢視密碼"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งรหัสผ่านสำหรับเปิดอ่าน"
           }
         }
       }
@@ -27445,6 +29293,12 @@
             "state" : "translated",
             "value" : "設定"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตั้งค่า"
+          }
         }
       }
     },
@@ -27532,6 +29386,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分享診斷報告"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์รายงานการวินิจฉัย"
           }
         }
       }
@@ -27621,6 +29481,12 @@
             "state" : "translated",
             "value" : "分享 JSON 報告"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์รายงาน JSON"
+          }
         }
       }
     },
@@ -27708,6 +29574,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分享文字報告"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์รายงานข้อความ"
           }
         }
       }
@@ -27797,6 +29669,12 @@
             "state" : "translated",
             "value" : "請僅在調查或處理應用程式問題時，視需要分享這份問題報告。應用程式不會自動傳送任何資料。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share this optional bug report only to investigate or respond to an app problem. Nothing is sent automatically."
+          }
         }
       }
     },
@@ -27884,6 +29762,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "顯示封面"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าปก"
           }
         }
       }
@@ -27980,6 +29864,12 @@
             "state" : "translated",
             "value" : "Apoiador Prata"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้สนับสนุน Silver"
+          }
         }
       }
     },
@@ -28067,6 +29957,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "白銀贊助"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิป Silver"
           }
         }
       }
@@ -28156,6 +30052,12 @@
             "state" : "translated",
             "value" : "單頁"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าเดี่ยว"
+          }
         }
       }
     },
@@ -28243,6 +30145,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "單頁顯示"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าเดี่ยว"
           }
         }
       }
@@ -28332,6 +30240,12 @@
             "state" : "translated",
             "value" : "單頁顯示，啟用捲動"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าเดี่ยว เปิดการเลื่อน"
+          }
         }
       }
     },
@@ -28419,6 +30333,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尺寸"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขนาด"
           }
         }
       }
@@ -28508,6 +30428,12 @@
             "state" : "translated",
             "value" : "已略過"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้ามแล้ว"
+          }
         }
       }
     },
@@ -28596,6 +30522,12 @@
             "state" : "translated",
             "value" : "已略過：%lld"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้าม: %lld"
+          }
         }
       }
     },
@@ -28683,6 +30615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "小 (S)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เล็ก (S)"
           }
         }
       }
@@ -28773,6 +30711,12 @@
             "state" : "machine_translated",
             "value" : "小額支持"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สนับสนุนระดับเล็ก"
+          }
         }
       }
     },
@@ -28861,6 +30805,12 @@
             "state" : "translated",
             "value" : "排序方式"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียงตาม"
+          }
         }
       }
     },
@@ -28948,6 +30898,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "排序方式"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลำดับการเรียง"
           }
         }
       }
@@ -29043,6 +30999,12 @@
             "state" : "translated",
             "value" : "分割方向"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิศทางการแบ่ง"
+          }
         }
       }
     },
@@ -29130,6 +31092,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選擇分割方向。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งแต่ละหน้าที่เลือกออกเป็นสองหน้าแยกกัน"
           }
         }
       }
@@ -29219,6 +31187,12 @@
             "state" : "translated",
             "value" : "左右分割（垂直裁切）"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งซ้าย / ขวา (แนวตั้ง)"
+          }
         }
       }
     },
@@ -29306,6 +31280,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "頁面分割"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งหน้า"
           }
         }
       }
@@ -29395,6 +31375,12 @@
             "state" : "translated",
             "value" : "頁面分割…"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งหน้า…"
+          }
         }
       }
     },
@@ -29483,6 +31469,12 @@
             "state" : "translated",
             "value" : "將雙頁跨頁分割為獨立的單頁。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งหน้าคู่เป็นหน้าเดี่ยวแยกกัน"
+          }
         }
       }
     },
@@ -29570,6 +31562,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "上下分割（水平裁切）"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งบน / ล่าง (แนวนอน)"
           }
         }
       }
@@ -29660,6 +31658,12 @@
             "state" : "translated",
             "value" : "分割..."
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบ่งหน้า..."
+          }
         }
       }
     },
@@ -29747,6 +31751,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "跨頁檢視"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มุมมองหน้าคู่"
           }
         }
       }
@@ -29836,6 +31846,12 @@
             "state" : "translated",
             "value" : "正在停止測試並刪除暫存檔案…"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังหยุดการทดสอบและลบไฟล์ชั่วคราว…"
+          }
         }
       }
     },
@@ -29924,6 +31940,12 @@
             "state" : "translated",
             "value" : "樣式"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปแบบ"
+          }
         }
       }
     },
@@ -30011,6 +32033,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "主旨"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หัวข้อ"
           }
         }
       }
@@ -30101,6 +32129,12 @@
             "state" : "translated",
             "value" : "支持"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สนับสนุนผู้พัฒนา"
+          }
         }
       }
     },
@@ -30190,6 +32224,12 @@
             "state" : "machine_translated",
             "value" : "支持開發者"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สนับสนุนผู้พัฒนา"
+          }
         }
       }
     },
@@ -30277,6 +32317,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "支持者圖示"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนผู้สนับสนุน"
           }
         }
       }
@@ -30366,6 +32412,12 @@
             "state" : "machine_translated",
             "value" : "支持者圖示為選購的一次性購買項目。無需購買即可繼續使用所有PDF編輯功能。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนผู้สนับสนุนเป็นการซื้อครั้งเดียวแบบสมัครใจ ฟีเจอร์แก้ไข PDF ทั้งหมดยังคงใช้งานได้โดยไม่ต้องซื้อ"
+          }
         }
       }
     },
@@ -30453,6 +32505,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "左右滑動以瀏覽頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปัดซ้ายหรือขวาเพื่อเปิดดูหน้าต่าง ๆ"
           }
         }
       }
@@ -30542,6 +32600,12 @@
             "state" : "translated",
             "value" : "在格線版面與跨頁版面之間切換。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับระหว่างมุมมองตารางและมุมมองหน้าคู่"
+          }
         }
       }
     },
@@ -30629,6 +32693,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點選頁面以開啟全螢幕預覽。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะที่หน้าเพื่อเปิดแสดงตัวอย่างเต็มหน้าจอ"
           }
         }
       }
@@ -30725,6 +32795,12 @@
             "state" : "translated",
             "value" : "Toque para dispensar a notificação"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะเพื่อปิดการแจ้งเตือน"
+          }
         }
       }
     },
@@ -30812,6 +32888,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "清理測試資料"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การล้างข้อมูลทดสอบ"
           }
         }
       }
@@ -30901,6 +32983,12 @@
             "state" : "translated",
             "value" : "無法刪除測試資料。下次會再嘗試清理。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test data could not be deleted. Cleanup will be retried next time."
+          }
         }
       }
     },
@@ -30988,6 +33076,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "測試日期"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วันที่ทดสอบ"
           }
         }
       }
@@ -31077,6 +33171,12 @@
             "state" : "machine_translated",
             "value" : "測試環境"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สภาพแวดล้อมการทดสอบ"
+          }
         }
       }
     },
@@ -31164,6 +33264,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "測試進度"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความคืบหน้าการทดสอบ"
           }
         }
       }
@@ -31253,6 +33359,12 @@
             "state" : "translated",
             "value" : "裝置溫度已達臨界程度，已略過測試。請等裝置降溫後再執行診斷。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test skipped because the device thermal state is critical. Let the device cool before running diagnostics again."
+          }
         }
       }
     },
@@ -31340,6 +33452,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "裝置溫度已達嚴重過熱程度，已略過測試。請等裝置降溫後再執行診斷。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test skipped because the device thermal state is serious. Let the device cool before running diagnostics again."
           }
         }
       }
@@ -31429,6 +33547,12 @@
             "state" : "translated",
             "value" : "無法判定裝置溫度狀態，已略過測試。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test skipped because the device thermal state is unknown."
+          }
         }
       }
     },
@@ -31517,6 +33641,12 @@
             "state" : "translated",
             "value" : "測試工作區"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พื้นที่ทำงานการทดสอบ"
+          }
         }
       }
     },
@@ -31604,6 +33734,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "測試"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทดสอบ"
           }
         }
       }
@@ -31694,6 +33830,12 @@
             "state" : "translated",
             "value" : "測試只在此裝置上執行。結果不會對外傳送。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทดสอบทำงานบนอุปกรณ์นี้เท่านั้น ผลลัพธ์จะไม่ถูกส่งออกภายนอก"
+          }
         }
       }
     },
@@ -31782,6 +33924,12 @@
             "state" : "translated",
             "value" : "測試只在此裝置上執行。結果不會自動傳送，你可以自行選擇複製或分享。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tests run only on this device. Results are not sent automatically; you can choose to copy or share them."
+          }
         }
       }
     },
@@ -31869,6 +34017,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "僅文字"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความเท่านั้น"
           }
         }
       }
@@ -31959,6 +34113,12 @@
             "state" : "machine_translated",
             "value" : "感謝你的支持！"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขอบคุณสำหรับการสนับสนุน!"
+          }
         }
       }
     },
@@ -32048,6 +34208,12 @@
             "state" : "machine_translated",
             "value" : "感謝你的支持。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขอบคุณสำหรับการสนับสนุนของคุณ"
+          }
         }
       }
     },
@@ -32135,6 +34301,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "感謝你！"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขอบคุณ!"
           }
         }
       }
@@ -32224,6 +34396,12 @@
             "state" : "translated",
             "value" : "計算出的總和檢查碼與預期值不符。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The calculated checksum did not match the expected value."
+          }
         }
       }
     },
@@ -32311,6 +34489,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下載的檔案不是有效的 PDF。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ที่ดาวน์โหลดไม่ใช่ไฟล์ PDF ที่ถูกต้อง"
           }
         }
       }
@@ -32400,6 +34584,12 @@
             "state" : "translated",
             "value" : "下載的檔案大小無效。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขนาดไฟล์ที่ดาวน์โหลดไม่ถูกต้อง"
+          }
         }
       }
     },
@@ -32487,6 +34677,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下載的 PDF 未通過完整性檢查。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ PDF ที่ดาวน์โหลดไม่ผ่านการตรวจสอบความสมบูรณ์"
           }
         }
       }
@@ -32576,6 +34772,12 @@
             "state" : "translated",
             "value" : "無法開啟產生的編輯測試文件。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The generated editing fixture could not be opened."
+          }
         }
       }
     },
@@ -32663,6 +34865,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "產生的編輯測試文件的頁面尺寸不符預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The generated editing fixture had unexpected page sizes."
           }
         }
       }
@@ -32752,6 +34960,12 @@
             "state" : "machine_translated",
             "value" : "密碼不能為空白。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่านต้องไม่ว่างเปล่า"
+          }
         }
       }
     },
@@ -32839,6 +35053,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "密碼不正確。請再試一次。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่านไม่ถูกต้อง โปรดลองอีกครั้ง"
           }
         }
       }
@@ -32928,6 +35148,12 @@
             "state" : "machine_translated",
             "value" : "密碼不相符。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่านไม่ตรงกัน"
+          }
         }
       }
     },
@@ -33015,6 +35241,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "必須先解除PDF鎖定，才能加入其中的頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต้องปลดล็อกไฟล์ PDF ก่อนจึงจะเพิ่มหน้าได้"
           }
         }
       }
@@ -33104,6 +35336,12 @@
             "state" : "translated",
             "value" : "上次診斷已中斷。下方顯示已儲存的結果。未完成的測試未繼續執行。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The previous diagnostic run was interrupted. Saved results are shown below; unfinished tests were not resumed."
+          }
         }
       }
     },
@@ -33191,6 +35429,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "無法完成購買。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถดำเนินการซื้อให้เสร็จสมบูรณ์ได้"
           }
         }
       }
@@ -33280,6 +35524,12 @@
             "state" : "machine_translated",
             "value" : "購買正在等候核准。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การซื้อกำลังรอการอนุมัติ"
+          }
         }
       }
     },
@@ -33367,6 +35617,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法準備要分享的報告。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The report could not be prepared for sharing."
           }
         }
       }
@@ -33456,6 +35712,12 @@
             "state" : "translated",
             "value" : "範例漫畫《The Try-it Club》（ためし部）由 Komairo Hiyori 創作，依據 CC BY 4.0 授權條款散布。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The sample manga, \"The Try-it Club\" (ためし部), is written by Komairo Hiyori. It is distributed under the CC BY 4.0 license."
+          }
         }
       }
     },
@@ -33543,6 +35805,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法刪除範例 PDF。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถลบไฟล์ PDF ตัวอย่างได้"
           }
         }
       }
@@ -33632,6 +35900,12 @@
             "state" : "translated",
             "value" : "無法從伺服器下載範例 PDF。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถดาวน์โหลดไฟล์ PDF ตัวอย่างจากเซิร์ฟเวอร์ได้"
+          }
         }
       }
     },
@@ -33719,6 +35993,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法下載範例 PDF。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถดาวน์โหลดไฟล์ PDF ตัวอย่างได้"
           }
         }
       }
@@ -33808,6 +36088,12 @@
             "state" : "translated",
             "value" : "範例 PDF 的下載 URL 無效。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL สำหรับดาวน์โหลดไฟล์ PDF ตัวอย่างไม่ถูกต้อง"
+          }
         }
       }
     },
@@ -33895,6 +36181,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法載入範例 PDF 清單。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถโหลดรายการไฟล์ PDF ตัวอย่างได้"
           }
         }
       }
@@ -33984,6 +36276,12 @@
             "state" : "machine_translated",
             "value" : "所選檔案不是有效的PDF文件。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ที่เลือกไม่ใช่เอกสาร PDF ที่ถูกต้อง"
+          }
         }
       }
     },
@@ -34071,6 +36369,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "所選PDF不包含任何頁面。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ PDF ที่เลือกไม่มีหน้าเอกสาร"
           }
         }
       }
@@ -34160,6 +36464,12 @@
             "state" : "translated",
             "value" : "無法完成測試。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถทำการทดสอบให้เสร็จสมบูรณ์ได้"
+          }
         }
       }
     },
@@ -34247,6 +36557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "測試已取消。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทดสอบถูกยกเลิก"
           }
         }
       }
@@ -34336,6 +36652,12 @@
             "state" : "translated",
             "value" : "無法準備測試工作區。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The test workspace could not be prepared."
+          }
         }
       }
     },
@@ -34423,6 +36745,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "沒有可儲存的PDF文件。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีเอกสาร PDF ที่จะบันทึก"
           }
         }
       }
@@ -34513,6 +36841,12 @@
             "state" : "translated",
             "value" : "字型等第三方素材可能適用個別的授權條款。涉及隱私權、公開形象權、著作人格權或其他權利時，仍須另行取得必要許可。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สื่อของบุคคลที่สาม รวมถึงฟอนต์ อาจอยู่ภายใต้เงื่อนไขสัญญาอนุญาตแยกต่างหาก สัญญาอนุญาตนี้ไม่แทนที่การอนุญาตที่อาจจำเป็นสำหรับสิทธิ์ความเป็นส่วนตัว สิทธิ์เผยแพร่ สิทธิ์ทางศีลธรรม หรือสิทธิ์อื่น ๆ"
+          }
         }
       }
     },
@@ -34600,6 +36934,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此 PDF 大小為 %@。下載將使用行動數據。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ PDF นี้มีขนาด %@ การดาวน์โหลดจะใช้ข้อมูลมือถือ"
           }
         }
       }
@@ -34689,6 +37029,12 @@
             "state" : "translated",
             "value" : "這份報告包含測試結果，也可能列出因儲存空間問題而略過測試的原因。請先查看下方的完整報告，再選擇收件人。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This report includes test results and may include storage-related skip reasons. Review the complete report below before choosing a recipient."
+          }
         }
       }
     },
@@ -34776,6 +37122,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此範例依據創用 CC 姓名標示 4.0 國際授權條款（CC BY 4.0）提供。你可以分享及改作此範例，包括用於商業用途。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ตัวอย่างนี้เผยแพร่ภายใต้สัญญาอนุญาต Creative Commons Attribution 4.0 International (CC BY 4.0) คุณสามารถแชร์และดัดแปลงได้ รวมถึงเพื่อวัตถุประสงค์ทางการค้า"
           }
         }
       }
@@ -34865,6 +37217,12 @@
             "state" : "translated",
             "value" : "這組測試涵蓋 CPU、記憶體、頁面編輯，以及最多 1,100 頁的 PDF 載入檢查。應用程式會依可用儲存空間選擇要測試的檔案大小，並在測試後刪除暫存 PDF。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This test suite includes CPU, memory, page editing and PDF load checks up to 1,100 pages. Available storage determines which sizes run. Temporary PDFs are deleted after testing."
+          }
         }
       }
     },
@@ -34952,6 +37310,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "縮圖尺寸"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขนาดภาพย่อ"
           }
         }
       }
@@ -35041,6 +37405,12 @@
             "state" : "machine_translated",
             "value" : "縮圖"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพย่อ"
+          }
         }
       }
     },
@@ -35128,6 +37498,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "標題"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อเรื่อง"
           }
         }
       }
@@ -35223,6 +37599,12 @@
             "state" : "translated",
             "value" : "切換選取"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับการเลือก"
+          }
         }
       }
     },
@@ -35310,6 +37692,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "水平分割 (上下)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บน / ล่าง (ตัดแนวนอน)"
           }
         }
       }
@@ -35399,6 +37787,12 @@
             "state" : "translated",
             "value" : "裁切頁邊"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดขอบ"
+          }
         }
       }
     },
@@ -35486,6 +37880,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "再試一次"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลองอีกครั้ง"
           }
         }
       }
@@ -35575,6 +37975,12 @@
             "state" : "translated",
             "value" : "教學與影片指南"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือและวิดีโอแนะนำ"
+          }
         }
       }
     },
@@ -35662,6 +38068,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "教學播放清單（YouTube Shorts）"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพลย์ลิสต์วิดีโอแนะนำ (YouTube Shorts)"
           }
         }
       }
@@ -35751,6 +38163,12 @@
             "state" : "machine_translated",
             "value" : "雙欄，左側"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สองคอลัมน์ ซ้าย"
+          }
         }
       }
     },
@@ -35838,6 +38256,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "雙欄，右側"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สองคอลัมน์ ขวา"
           }
         }
       }
@@ -35927,6 +38351,12 @@
             "state" : "machine_translated",
             "value" : "雙頁，左側"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สองหน้า ซ้าย"
+          }
         }
       }
     },
@@ -36014,6 +38444,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "雙頁，右側"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สองหน้า ขวา"
           }
         }
       }
@@ -36103,6 +38539,12 @@
             "state" : "translated",
             "value" : "已將選取的 2 頁移到開頭，再移到結尾。全部 12 頁均保留預期的相對順序與選取狀態。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two selected pages moved to the beginning and then the end. All 12 pages retained their relative order and selection."
+          }
         }
       }
     },
@@ -36190,6 +38632,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選取的 2 頁已旋轉至 270 度，未選取的 10 頁維持 0 度。頁面順序與選取狀態均符合預期。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two selected pages rotated to 270 degrees; ten unselected pages remained at 0 degrees. Page order and selection matched."
           }
         }
       }
@@ -36279,6 +38727,12 @@
             "state" : "machine_translated",
             "value" : "無法完成操作"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถดำเนินการให้เสร็จสมบูรณ์ได้"
+          }
         }
       }
     },
@@ -36366,6 +38820,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法從這些影像建立 PDF。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถสร้างไฟล์ PDF จากรูปภาพเหล่านี้ได้"
           }
         }
       }
@@ -36455,6 +38915,12 @@
             "state" : "machine_translated",
             "value" : "無法載入支持選項"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถโหลดตัวเลือกการสนับสนุนได้"
+          }
         }
       }
     },
@@ -36542,6 +39008,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法讀取影像：%@"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถอ่านรูปภาพได้: %@"
           }
         }
       }
@@ -36631,6 +39103,12 @@
             "state" : "translated",
             "value" : "已還原並重做旋轉與移動操作。頁面順序、旋轉角度、繪製內容、選取狀態及編輯記錄狀態均符合預期。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undid and redid rotation and movement. Page order, rotations, rendered content, selection and history state matched."
+          }
         }
       }
     },
@@ -36718,6 +39196,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還原"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกทำ"
           }
         }
       }
@@ -36807,6 +39291,12 @@
             "state" : "translated",
             "value" : "還原或重做後的文件、選取狀態或編輯記錄狀態不符預期。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo or redo did not restore the expected document, selection or history state."
+          }
         }
       }
     },
@@ -36894,6 +39384,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "指定每邊裁剪的百分比。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดขอบทั้งสี่ด้านของแต่ละหน้าที่เลือกอย่างสม่ำเสมอ"
           }
         }
       }
@@ -36983,6 +39479,12 @@
             "state" : "translated",
             "value" : "未知"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ทราบ"
+          }
         }
       }
     },
@@ -37070,6 +39572,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "未儲存的更改"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
           }
         }
       }
@@ -37159,6 +39667,12 @@
             "state" : "machine_translated",
             "value" : "未命名"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีชื่อ"
+          }
         }
       }
     },
@@ -37246,6 +39760,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "使用「文件」開啟PDF。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้เมนูเอกสารเพื่อเปิดไฟล์ PDF"
           }
         }
       }
@@ -37335,6 +39855,12 @@
             "state" : "machine_translated",
             "value" : "若要回復先前購買的圖示，請在「支持者圖示」畫面使用「回復購買項目」。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ «กู้คืนการซื้อ» บนหน้าจอ «ไอคอนผู้สนับสนุน» เพื่อกู้คืนไอคอนที่เคยซื้อไว้"
+          }
         }
       }
     },
@@ -37422,6 +39948,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "使用「儲存」輸出編輯後的PDF。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ปุ่มบันทึกเพื่อส่งออกไฟล์ PDF ที่แก้ไขแล้ว"
           }
         }
       }
@@ -37511,6 +40043,12 @@
             "state" : "translated",
             "value" : "報告不包含使用者的文件、密碼、檔案路徑或個人裝置名稱。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "User documents, passwords, file paths and personal device names are not included."
+          }
         }
       }
     },
@@ -37598,6 +40136,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已在獨立的暫存區確認診斷記錄可持續保留、14 天的保留期限、允許的記錄欄位，以及工作階段中斷與正常結束後的回復情況。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verified log persistence, the 14-day retention boundary, allowed record fields, and interrupted versus clean session recovery in an isolated temporary store."
           }
         }
       }
@@ -37687,6 +40231,12 @@
             "state" : "translated",
             "value" : "版本"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เวอร์ชัน"
+          }
         }
       }
     },
@@ -37774,6 +40324,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "版本資訊"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อมูลเวอร์ชัน"
           }
         }
       }
@@ -37863,6 +40419,12 @@
             "state" : "translated",
             "value" : "檢視"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มุมมอง"
+          }
         }
       }
     },
@@ -37950,6 +40512,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "回報問題時，請檢視並拷貝診斷記錄。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูและคัดลอกบันทึกการวินิจฉัยเมื่อแจ้งปัญหา"
           }
         }
       }
@@ -38039,6 +40607,12 @@
             "state" : "translated",
             "value" : "檢視診斷記錄"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูบันทึกการวินิจฉัย"
+          }
         }
       }
     },
@@ -38127,6 +40701,12 @@
             "state" : "machine_translated",
             "value" : "檢視屬性並更改PDF中繼資料。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูคุณสมบัติและเปลี่ยนเมตาดาต้าของ PDF"
+          }
         }
       }
     },
@@ -38214,6 +40794,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新使用此作品時"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อนำผลงานนี้ไปใช้ซ้ำ"
           }
         }
       }
@@ -38304,6 +40890,12 @@
             "state" : "machine_translated",
             "value" : "已回復購買項目。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กู้คืนการซื้อของคุณแล้ว"
+          }
         }
       }
     },
@@ -38393,6 +40985,12 @@
             "state" : "machine_translated",
             "value" : "你的支持有助於持續更新App。無需購買即可使用所有功能。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสนับสนุนของคุณช่วยให้แอปได้รับการอัปเดตอย่างต่อเนื่อง คุณสามารถใช้งานฟีเจอร์ทั้งหมดได้โดยไม่ต้องซื้อ"
+          }
         }
       }
     },
@@ -38481,6 +41079,12 @@
             "state" : "machine_translated",
             "value" : "你的支持者圖示現在已可使用。"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอนผู้สนับสนุนของคุณพร้อมใช้งานแล้ว"
+          }
         }
       }
     },
@@ -38568,6 +41172,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "已回復你的支持者圖示。"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กู้คืนไอคอนผู้สนับสนุนของคุณแล้ว"
           }
         }
       }
@@ -38663,6 +41273,12 @@
             "state" : "translated",
             "value" : "縮放 %.1f倍"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซูม %.1fx"
+          }
         }
       }
     },
@@ -38757,6 +41373,12 @@
             "state" : "translated",
             "value" : "隱私權政策"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นโยบายความเป็นส่วนตัว"
+          }
         }
       }
     },
@@ -38838,6 +41460,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld páginas"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld หน้า"
           }
         }
       }
