@@ -61,6 +61,11 @@
           "description": "Puoi utilizzare l'icona sostenitore \"Bronzo\" in modo permanente.",
           "displayName": "Supporto Bronzo",
           "locale": "it"
+        },
+        {
+          "description": "ใช้งานไอคอนผู้สนับสนุน \"Bronze\" ได้อย่างถาวร",
+          "displayName": "ทิป Bronze",
+          "locale": "th"
         }
       ],
       "productID": "supporter_icon_bronze_ut",
@@ -117,6 +122,11 @@
           "description": "Puoi utilizzare l'icona sostenitore \"Argento\" in modo permanente.",
           "displayName": "Supporto Argento",
           "locale": "it"
+        },
+        {
+          "description": "ใช้งานไอคอนผู้สนับสนุน \"Silver\" ได้อย่างถาวร",
+          "displayName": "ทิป Silver",
+          "locale": "th"
         }
       ],
       "productID": "supporter_icon_silver_ut",
@@ -173,6 +183,11 @@
           "description": "Puoi utilizzare l'icona sostenitore \"Oro\" in modo permanente.",
           "displayName": "Supporto Oro",
           "locale": "it"
+        },
+        {
+          "description": "ใช้งานไอคอนผู้สนับสนุน \"Gold\" ได้อย่างถาวร",
+          "displayName": "ทิป Gold",
+          "locale": "th"
         }
       ],
       "productID": "supporter_icon_gold_ut",

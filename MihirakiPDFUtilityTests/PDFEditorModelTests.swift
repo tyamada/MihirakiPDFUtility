@@ -141,6 +141,16 @@ struct PDFEditorModelTests {
             URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_it.html")!
         )
 
+        // Dedicated Thai page
+        #expect(
+            AppVersionInfo.privacyPolicyURL(preferredLanguages: ["th-TH"]) ==
+            URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_th.html")!
+        )
+        #expect(
+            AppVersionInfo.privacyPolicyURL(preferredLanguages: ["th"]) ==
+            URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_th.html")!
+        )
+
         // Fallback for languages without dedicated pages
         #expect(
             AppVersionInfo.privacyPolicyURL(preferredLanguages: ["nl-NL"]) ==

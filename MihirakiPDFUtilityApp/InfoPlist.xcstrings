@@ -94,6 +94,12 @@
             "state" : "machine_translated",
             "value" : "MihirakiPDFUtility"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
         }
       }
     },
@@ -190,6 +196,12 @@
             "state" : "machine_translated",
             "value" : "MihirakiPDFUtility"
           }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
         }
       }
     },
@@ -284,6 +296,12 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "© 2026 Takuma Yamada"
           }
         }

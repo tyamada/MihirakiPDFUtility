@@ -27,6 +27,7 @@ struct AppVersionInfo: Equatable, Sendable {
         "ko": URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_ko.html")!,
         "ne": URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_ne.html")!,
         "pt": URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_pt.html")!,
+        "th": URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_th.html")!,
         "vi": URL(string: "https://tyamada.github.io/MihirakiPDFUtility/privacy_vi.html")!,
     ]
 
