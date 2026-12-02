@@ -1,3 +1,2 @@
-Verbesserte Benutzeroberflächentexte auf Deutsch, Französisch, Italienisch und Traditionellem Chinesisch sowie aktualisierte Hilfe- und Kaufwiederherstellungshinweise.
-Aktualisiertes Laden und Zwischenspeichern des Beispiel-PDF-Katalogs bei weiterhin offline verfügbaren heruntergeladenen PDFs.
-Verbesserte Lesbarkeit von Details auf kleinen Bildschirmen und bei größerer Schriftgröße sowie stabilere Beibehaltung der PDF-Version beim Export.
+Vollständige thailändische (th) Benutzeroberfläche sowie thailändische Support- und Datenschutzseiten hinzugefügt.
+Fehlende Übersetzungsschlüssel für Spanisch, Filipino, Indonesisch, Vietnamesisch, Nepali und Portugiesisch vervollständigt.

@@ -1,3 +1,2 @@
-Amélioration des textes d’interface en français, allemand, italien et chinois traditionnel, ainsi que de l’aide et des explications de restauration des achats.
-Mise à jour du chargement et de la mise en cache du catalogue d’exemples PDF, tout en conservant les PDF téléchargés disponibles hors ligne.
-Meilleure lisibilité des détails sur petits écrans et avec de grandes tailles de texte, et conservation fiabilisée de la version PDF lors de l’exportation.
+Ajout de la localisation complète en thaï (th) ainsi que des pages d’assistance et de confidentialité en thaï.
+Complément des traductions manquantes en espagnol, filipino, indonésien, vietnamien, népalais et portugais.
