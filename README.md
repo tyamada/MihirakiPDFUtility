@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-Available on the [App Store](https://apps.apple.com/app/id6814705870) in 19 countries/regions (as of December 2, 2026; iOS 1.0.5 is live, including Germany, France, and Italy). See the [latest expansion plan & audit (Japanese)](planning/2026-11-26-next-regions-expansion-plan/00-plan-and-decision-gates-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
+Available on the [App Store](https://apps.apple.com/app/id6814705870) in 19 countries/regions (as of December 3, 2026; iOS 1.0.5 is live including Germany, France, and Italy, and iOS 1.0.6 with Thai UI is waiting for App Review). See the [latest expansion plan & audit (Japanese)](planning/2026-11-26-next-regions-expansion-plan/00-plan-and-decision-gates-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
 
 English | [日本語](README_ja.md)
 
@@ -29,7 +29,7 @@ This repository was created to develop a new app based on code and specification
 - Run an on-device CPU, memory and PDF workflow performance test from Settings > Diagnostics > Run Performance Test
 - View or copy on-device diagnostic logs from Settings > Diagnostics > View Diagnostic Logs; logs exclude personal information and PDF contents and expire after 14 days (pruned on startup/read/write)
 - Review diagnostic test reports before manually sharing them; reports are not sent automatically. The separate performance test report can include the device name, so check its contents before sharing
-- User interface localized in 14 languages (Japanese, English, Korean, Simplified Chinese, Traditional Chinese, German, French, Spanish, Portuguese, Italian, Vietnamese, Filipino, Nepali, Indonesian)
+- User interface localized in 15 languages (Japanese, English, Korean, Simplified Chinese, Traditional Chinese, German, French, Spanish, Portuguese, Italian, Thai, Vietnamese, Filipino, Nepali, Indonesian)
 - Sample manga catalog v2 (51 volumes across 17 locales) and official YouTube Shorts video guides
 - Optional non-consumable In-App Purchases for permanent Bronze, Silver, and Gold supporter icons
 - Marketing, privacy and support pages for GitHub Pages

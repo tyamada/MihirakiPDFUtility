@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-現在、19の国・地域（ドイツ・フランス・イタリア含む）で [App Store](https://apps.apple.com/app/id6814705870) にて配信中です（2026年12月2日時点・iOS `1.0.5` 公開中）。最新の配信計画・調査記録は[次期配信地域計画](planning/2026-11-26-next-regions-expansion-plan/00-plan-and-decision-gates-ja.md)、2026-11-23時点の公開記録は[公開準備記録](docs/PUBLICATION_STATUS_20261123.ja.md)を参照してください。
+現在、19の国・地域（ドイツ・フランス・イタリア含む）で [App Store](https://apps.apple.com/app/id6814705870) にて配信中です（2026年12月3日時点・iOS `1.0.5` 公開中、タイ語UI対応の `1.0.6` は App Review 審査待ち）。最新の配信計画・調査記録は[次期配信地域計画](planning/2026-11-26-next-regions-expansion-plan/00-plan-and-decision-gates-ja.md)、2026-11-23時点の公開記録は[公開準備記録](docs/PUBLICATION_STATUS_20261123.ja.md)を参照してください。
 
 [English](README.md) | 日本語
 
@@ -24,7 +24,7 @@ MihirakiPDFUtilityは、PDFページの並べ替え、回転、挿入、削除�
 - 未保存マークと、別のPDFを開く前の保存確認
 - パスワード保護PDFの解除および書き出しPDFへの閲覧パスワード設定
 - タイトル、作成者、件名、キーワードの文書プロパティ編集、見開き表示設定（表紙有無・綴じ方向）
-- String Catalogによる14言語UI（日・英・簡・繁・韓・独・仏・西・葡・伊・越・比・尼・ネパール等）
+- String Catalogによる15言語UI（日・英・簡・繁・韓・独・仏・伊・西・葡・泰・越・比・尼・ネパール）
 - サンプル漫画v2カタログ（17言語地域・全51冊）および公式YouTube Shorts動画チュートリアル連携
 - Filesアプリや共有シートからのPDF直接オープン
 - 「設定 > 診断 > パフォーマンステストを実行」からCPU・メモリ・PDF操作の端末内性能テスト
