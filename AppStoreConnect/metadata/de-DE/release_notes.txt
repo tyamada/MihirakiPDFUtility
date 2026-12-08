@@ -1,2 +1,3 @@
-Vollständige thailändische (th) Benutzeroberfläche sowie thailändische Support- und Datenschutzseiten hinzugefügt.
-Fehlende Übersetzungsschlüssel für Spanisch, Filipino, Indonesisch, Vietnamesisch, Nepali und Portugiesisch vervollständigt.
+Neu in 1.0.7:
+- Lokalisierte App Store-Bildschirmfotos für iPhone, iPhone Duo und iPad in den unterstützten Sprachen aktualisiert
+- Kleinere Verbesserungen bei Stabilität und Lokalisierung

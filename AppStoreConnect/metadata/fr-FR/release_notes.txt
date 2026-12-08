@@ -1,2 +1,3 @@
-Ajout de la localisation complète en thaï (th) ainsi que des pages d’assistance et de confidentialité en thaï.
-Complément des traductions manquantes en espagnol, filipino, indonésien, vietnamien, népalais et portugais.
+Nouveautés de la version 1.0.7 :
+- Mise à jour des captures d’écran localisées de l’App Store pour iPhone, iPhone Duo et iPad dans les langues prises en charge
+- Améliorations mineures de la stabilité et de la localisation
