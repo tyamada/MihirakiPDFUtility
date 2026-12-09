@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-Available on the [App Store](https://apps.apple.com/app/id6814705870) in 27 countries/regions (as of December 9, 2026; iOS 1.0.7 is live with 15-language UI including Thai, across 27 countries/regions including Spain, Portugal, Mexico, Brazil, Vietnam, Indonesia, Philippines, and Nepal). See the [latest expansion plan & audit (Japanese)](planning/2026-12-09-stage3-expansion-plan/00-plan-and-decision-gates-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
+Available on the [App Store](https://apps.apple.com/app/id6814705870) in 27 countries/regions (as of December 10, 2026; iOS 1.0.8 is live with 15-language UI and 14 App Store localizations, across 27 countries/regions including Spain, Portugal, Mexico, Brazil, Vietnam, Indonesia, Philippines, and Nepal). See the [latest expansion plan & audit (Japanese)](planning/2026-12-09-stage3-expansion-plan/00-plan-and-decision-gates-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
 
 English | [日本語](README_ja.md)
 
