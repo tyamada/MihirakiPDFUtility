@@ -1,0 +1,41 @@
+“Mihiraki PDF Utility” adalah alat serbaguna untuk mengatur, mengedit, dan membaca halaman PDF di iPhone dan iPad. Cocok untuk belajar, dokumen kerja, buku digital, dan manga.
+
+[Fitur Utama]
+■ Tampilan Halaman Ganda (Mihiraki)
+Lihat dua halaman berdampingan dengan dukungan penuh urutan baca Kanan ke Kiri (RTL), ideal untuk manga dan buku.
+
+■ Pemisahan Halaman Lanjutan
+Pisahkan halaman ganda menjadi halaman tunggal. Mendukung pemisahan vertikal (kiri/kanan) dan horizontal (atas/bawah).
+
+■ Pengurutan & Penggabungan Fleksibel
+Atur ulang halaman secara intuitif dengan seret dan lepas. Gabungkan beberapa PDF, sisipkan halaman kosong, putar, atau hapus halaman dengan mudah.
+
+■ Pemotongan Margin
+Pangkas margin hasil pemindaian yang tidak diinginkan pada halaman pilihan secara fleksibel.
+
+■ Impor Folder Gambar & Pembuatan PDF
+Impor folder gambar atau foto langsung ke aplikasi, atur urutan halaman, dan buat dokumen PDF baru.
+
+■ PDF Sampel Resmi
+Unduh manga dan dokumen sampel resmi langsung di dalam aplikasi untuk mencoba fitur tampilan ganda dan pengeditan.
+
+■ Keamanan & Metadata
+Buka dan ekspor PDF yang dilindungi kata sandi. Edit judul, penulis, subjek, dan kata kunci dokumen.
+
+■ Diagnostik & Log Lokal
+Jalankan uji performa dan lihat log diagnostik lokal yang disimpan selama 14 hari di perangkat. Tidak ada yang dikirim otomatis, dan data pribadi maupun isi PDF tidak pernah disertakan.
+
+■ Dirancang untuk iPad & Layar Besar
+Mendukung pintasan keyboard, trackpad, Split View, dan Slide Over.
+
+■ Pratinjau Layar Penuh & Zoom
+Periksa detail dengan resolusi tinggi serta zoom cubit 1x–5x.
+
+■ Dukungan 15 Bahasa
+Tersedia dalam bahasa Indonesia, Inggris, Jepang, Korea, Mandarin (Sederhana & Tradisional), Jerman, Prancis, Italia, Spanyol, Portugis, Thai, Vietnam, Filipina, dan Nepal.
+
+■ Pemrosesan 100% di Perangkat
+Semua pemrosesan PDF berlangsung secara lokal. Dokumen Anda tidak pernah diunggah ke server eksternal.
+
+■ Ikon Pendukung Opsional
+Semua fitur pengeditan dan pembacaan PDF sepenuhnya gratis. Pembelian satu kali opsional tersedia untuk membuka ikon Perunggu, Perak, dan Emas secara permanen.

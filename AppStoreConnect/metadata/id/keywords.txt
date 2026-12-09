@@ -1,0 +1,1 @@
+pdf,halaman ganda,gabung,pisah,urutkan,manga,putar,potong,editor,pembaca,dokumen

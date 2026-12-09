@@ -1,0 +1,3 @@
+Yang Baru di 1.0.8:
+- Menambahkan halaman App Store dalam bahasa Indonesia, Spanyol, Portugis (Brasil), Vietnam, dan Mandarin Sederhana
+- Memperbarui tangkapan layar untuk iPhone, iPhone Duo, dan iPad

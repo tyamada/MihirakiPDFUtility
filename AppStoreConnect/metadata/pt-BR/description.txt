@@ -1,0 +1,41 @@
+O “Mihiraki PDF Utility” é uma ferramenta versátil para organizar, editar e ler páginas PDF no iPhone e iPad. Ideal para estudos, documentos de trabalho, livros digitalizados e mangás.
+
+[Principais recursos]
+■ Visualização em página dupla (Mihiraki)
+Veja duas páginas lado a lado com suporte completo à leitura da direita para a esquerda (RTL), perfeito para mangás e livros.
+
+■ Divisão avançada de páginas
+Divida páginas duplas em páginas individuais, com suporte para divisão vertical (esquerda/direita) e horizontal (superior/inferior).
+
+■ Reordenação e junção flexíveis
+Reorganize páginas com arrastar e soltar. Junte vários arquivos PDF, insira páginas em branco e gire ou remova páginas facilmente.
+
+■ Corte de margens
+Remova margens indesejadas de digitalizações nas páginas selecionadas com ajuste personalizável.
+
+■ Importação de pastas de imagens e criação de PDF
+Importe pastas de imagens ou fotos, ajuste a ordem das páginas e gere um novo arquivo PDF.
+
+■ PDFs de amostra oficiais
+Baixe mangás e documentos de amostra oficiais diretamente no app para testar todos os recursos.
+
+■ Segurança e metadados
+Abra e exporte PDFs protegidos por senha. Edite título, autor, assunto e palavras-chave.
+
+■ Diagnóstico local e registros
+Execute testes de desempenho e consulte registros locais mantidos por 14 dias no dispositivo. Nada é enviado automaticamente e nenhum dado pessoal ou conteúdo de PDF é incluído.
+
+■ Projetado para iPad e telas grandes
+Suporte a atalhos de teclado, trackpad, Split View e Slide Over.
+
+■ Visualização em tela cheia e zoom
+Inspecione detalhes em alta resolução com zoom de 1x a 5x.
+
+■ Suporte a 15 idiomas
+Disponível em português, inglês, japonês, coreano, chinês (simplificado e tradicional), alemão, francês, italiano, espanhol, tailandês, vietnamita, filipino, nepalês e indonésio.
+
+■ Processamento 100% no dispositivo
+Todo o processamento acontece localmente. Seus documentos nunca são enviados para servidores externos.
+
+■ Ícones de apoiador opcionais
+Todos os recursos de edição e leitura são gratuitos. Compras únicas opcionais desbloqueiam permanentemente os ícones Bronze, Prata e Ouro.

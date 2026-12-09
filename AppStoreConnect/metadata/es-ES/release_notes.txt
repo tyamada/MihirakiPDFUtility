@@ -1,0 +1,3 @@
+Novedades en 1.0.8:
+- Añadida ficha de App Store en español, portugués (Brasil), vietnamita, indonesio y chino simplificado
+- Capturas de pantalla actualizadas para iPhone, iPhone Duo y iPad

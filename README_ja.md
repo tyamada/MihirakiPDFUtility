@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-現在、19の国・地域（ドイツ・フランス・イタリア含む）で [App Store](https://apps.apple.com/app/id6814705870) にて配信中です（2026年12月9日時点・iOS `1.0.7` 公開中・タイ語を含む15言語UI対応）。最新の配信計画・調査記録は[次期配信地域計画](planning/2026-11-26-next-regions-expansion-plan/00-plan-and-decision-gates-ja.md)、2026-11-23時点の公開記録は[公開準備記録](docs/PUBLICATION_STATUS_20261123.ja.md)を参照してください。
+現在、27の国・地域（スペイン・ポルトガル・メキシコ・ブラジル・ベトナム・インドネシア・フィリピン・ネパール含む）で [App Store](https://apps.apple.com/app/id6814705870) にて配信中です（2026年12月9日時点・iOS `1.0.7` 公開中・タイ語を含む15言語UI対応）。最新の配信計画・調査記録は[次期配信地域計画](planning/2026-12-09-stage3-expansion-plan/00-plan-and-decision-gates-ja.md)、2026-11-23時点の公開記録は[公開準備記録](docs/PUBLICATION_STATUS_20261123.ja.md)を参照してください。
 
 [English](README.md) | 日本語
 

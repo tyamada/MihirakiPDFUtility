@@ -1,0 +1,3 @@
+Novidades da versão 1.0.8:
+- Adicionada página da App Store em português (Brasil), espanhol, vietnamita, indonésio e chinês simplificado
+- Capturas de tela atualizadas para iPhone, iPhone Duo e iPad

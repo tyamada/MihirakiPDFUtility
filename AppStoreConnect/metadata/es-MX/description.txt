@@ -1,0 +1,41 @@
+“Mihiraki PDF Utility” es una herramienta versátil para organizar, editar y leer páginas PDF en tu iPhone y iPad. Ideal para estudios, documentos de trabajo, libros digitalizados y manga.
+
+[Funciones principales]
+■ Vista a doble página (Mihiraki)
+Visualiza dos páginas lado a lado con soporte completo para lectura de derecha a izquierda (RTL), ideal para manga y libros.
+
+■ División avanzada de páginas
+Divide páginas dobles en páginas individuales. Compatible con división vertical (izquierda/derecha) y horizontal (arriba/abajo).
+
+■ Reordenación y combinación flexible
+Reorganiza páginas con arrastrar y soltar. Une varios archivos PDF, inserta páginas en blanco y rota o elimina páginas fácilmente.
+
+■ Recorte de márgenes
+Elimina márgenes no deseados de escaneos en las páginas seleccionadas con ajuste personalizable.
+
+■ Importación de carpetas de imágenes y creación de PDF
+Importa carpetas de imágenes o fotos, ajusta el orden de las páginas y genera un nuevo archivo PDF.
+
+■ PDFs de muestra oficiales
+Descarga manga y documentos de muestra oficiales directamente desde la app para probar las funciones de lectura y edición.
+
+■ Seguridad y metadatos
+Abre y exporta PDFs protegidos con contraseña. Edita título, autor, asunto y palabras clave.
+
+■ Diagnóstico local y registros
+Ejecuta pruebas de rendimiento y consulta registros locales conservados durante 14 días en tu dispositivo. Nada se envía automáticamente y nunca se incluyen datos personales ni contenido de tus PDFs.
+
+■ Diseñado para iPad y pantallas grandes
+Compatible con atajos de teclado, trackpad, Split View y Slide Over.
+
+■ Vista previa a pantalla completa y zoom
+Inspecciona detalles con renderizado de alta resolución y zoom de 1x a 5x.
+
+■ Soporte en 15 idiomas
+Disponible en español, inglés, japonés, coreano, chino (simplificado y tradicional), alemán, francés, italiano, portugués, tailandés, vietnamita, filipino, nepalí e indonesio.
+
+■ Procesamiento 100 % en el dispositivo
+Todo el procesamiento se realiza localmente. Tus documentos nunca se suben a servidores externos.
+
+■ Iconos de apoyo opcionales
+Todas las funciones de edición y lectura son gratuitas. Las compras únicas opcionales desbloquean iconos de apoyo Bronce, Plata y Oro de forma permanente.

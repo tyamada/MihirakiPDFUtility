@@ -1,0 +1,3 @@
+Có gì mới trong 1.0.8:
+- Bổ sung trang App Store bằng tiếng Việt, tiếng Tây Ban Nha, tiếng Bồ Đào Nha (Brazil), tiếng Indonesia và tiếng Trung giản thể
+- Cập nhật ảnh chụp màn hình cho iPhone, iPhone Duo và iPad

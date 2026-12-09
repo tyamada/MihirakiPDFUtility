@@ -1,0 +1,41 @@
+“Mihiraki PDF Utility” là công cụ đa năng giúp sắp xếp, chỉnh sửa và đọc trang PDF trên iPhone và iPad. Phù hợp cho học tập, tài liệu công việc, sách số hóa và manga.
+
+[Tính năng chính]
+■ Chế độ xem trang đôi (Mihiraki)
+Hiển thị hai trang cạnh nhau với hỗ trợ đầy đủ thứ tự đọc từ phải sang trái (RTL), lý tưởng cho manga và sách.
+
+■ Tách trang nâng cao
+Tách trang đôi thành từng trang đơn riêng biệt, hỗ trợ tách dọc (trái/phải) và tách ngang (trên/dưới).
+
+■ Sắp xếp & gộp trang linh hoạt
+Kéo thả trực quan để đổi thứ tự trang. Dễ dàng gộp nhiều tệp PDF, chèn trang trắng, xoay hoặc xóa trang.
+
+■ Cắt lề thừa
+Loại bỏ viền thừa khi quét tài liệu trên các trang đã chọn với tùy chỉnh linh hoạt.
+
+■ Nhập thư mục ảnh & tạo PDF
+Nhập trực tiếp thư mục ảnh hoặc bản quét, sắp xếp thứ tự trang và tạo tệp PDF mới.
+
+■ Tệp PDF mẫu chính thức
+Tải manga và tài liệu mẫu chính thức ngay trong ứng dụng để trải nghiệm tính năng đọc và chỉnh sửa.
+
+■ Bảo mật & siêu dữ liệu
+Mở và xuất tệp PDF có mật khẩu. Chỉnh sửa tiêu đề, tác giả, chủ đề và từ khóa.
+
+■ Chẩn đoán & nhật ký cục bộ
+Chạy kiểm tra hiệu năng và xem nhật ký cục bộ được lưu 14 ngày trên thiết bị. Không tự động gửi dữ liệu và không bao gồm thông tin cá nhân hay nội dung PDF.
+
+■ Tối ưu cho iPad & màn hình lớn
+Hỗ trợ phím tắt bàn phím, bàn di chuột, Split View và Slide Over.
+
+■ Xem trước toàn màn hình & thu phóng
+Hiển thị độ phân giải cao với thu phóng từ 1x đến 5x.
+
+■ Hỗ trợ 15 ngôn ngữ
+Hỗ trợ tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Hàn, tiếng Trung (giản thể & phồn thể), tiếng Đức, tiếng Pháp, tiếng Ý, tiếng Tây Ban Nha, tiếng Bồ Đào Nha, tiếng Thái, tiếng Philippines, tiếng Nepal và tiếng Indonesia.
+
+■ Xử lý 100% trên thiết bị
+Mọi thao tác xử lý PDF đều diễn ra cục bộ. Tài liệu của bạn không bao giờ được tải lên máy chủ bên ngoài.
+
+■ Biểu tượng ủng hộ tùy chọn
+Tất cả tính năng chỉnh sửa và đọc PDF đều miễn phí. Gói ủng hộ một lần tùy chọn giúp mở khóa vĩnh viễn biểu tượng Đồng, Bạc và Vàng.
