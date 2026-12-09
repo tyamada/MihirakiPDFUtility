@@ -1,3 +1,3 @@
-Novità nella versione 1.0.7:
-- Aggiornati gli screenshot localizzati su App Store per iPhone, iPhone Duo e iPad nelle lingue supportate
-- Piccoli miglioramenti alla stabilità e alla localizzazione
+Novità nella versione 1.0.8:
+- Aggiunte schede App Store e screenshot localizzati in cinese semplificato, spagnolo (Spagna e Messico), portoghese (Brasile), vietnamita e indonesiano
+- Disponibilità estesa a 27 paesi e regioni

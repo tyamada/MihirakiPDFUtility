@@ -1,3 +1,3 @@
-Nouveautés de la version 1.0.7 :
-- Mise à jour des captures d’écran localisées de l’App Store pour iPhone, iPhone Duo et iPad dans les langues prises en charge
-- Améliorations mineures de la stabilité et de la localisation
+Nouveautés de la version 1.0.8 :
+- Ajout des fiches App Store et captures d’écran localisées en chinois simplifié, espagnol (Espagne et Mexique), portugais (Brésil), vietnamien et indonésien
+- Disponibilité étendue à 27 pays et régions

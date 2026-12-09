@@ -1,3 +1,3 @@
-Neu in 1.0.7:
-- Lokalisierte App Store-Bildschirmfotos für iPhone, iPhone Duo und iPad in den unterstützten Sprachen aktualisiert
-- Kleinere Verbesserungen bei Stabilität und Lokalisierung
+Neu in 1.0.8:
+- App Store-Seiten und lokalisierte Bildschirmfotos für vereinfachtes Chinesisch, Spanisch (Spanien & Mexiko), Portugiesisch (Brasilien), Vietnamesisch und Indonesisch hinzugefügt
+- Verfügbarkeit auf 27 Länder und Regionen erweitert
