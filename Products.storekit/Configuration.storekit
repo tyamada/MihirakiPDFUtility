@@ -66,6 +66,16 @@
           "description": "ใช้งานไอคอนผู้สนับสนุน \"Bronze\" ได้อย่างถาวร",
           "displayName": "ทิป Bronze",
           "locale": "th"
+        },
+        {
+          "description": "Mở khóa vĩnh viễn biểu tượng ủng hộ \"Bronze\".",
+          "displayName": "Ủng hộ Bronze",
+          "locale": "vi"
+        },
+        {
+          "description": "Anda dapat menggunakan ikon pendukung \"Bronze\" secara permanen.",
+          "displayName": "Tip Bronze",
+          "locale": "id"
         }
       ],
       "productID": "supporter_icon_bronze_ut",
@@ -127,6 +137,16 @@
           "description": "ใช้งานไอคอนผู้สนับสนุน \"Silver\" ได้อย่างถาวร",
           "displayName": "ทิป Silver",
           "locale": "th"
+        },
+        {
+          "description": "Mở khóa vĩnh viễn biểu tượng ủng hộ \"Silver\".",
+          "displayName": "Ủng hộ Silver",
+          "locale": "vi"
+        },
+        {
+          "description": "Anda dapat menggunakan ikon pendukung \"Silver\" secara permanen.",
+          "displayName": "Tip Silver",
+          "locale": "id"
         }
       ],
       "productID": "supporter_icon_silver_ut",
@@ -188,6 +208,16 @@
           "description": "ใช้งานไอคอนผู้สนับสนุน \"Gold\" ได้อย่างถาวร",
           "displayName": "ทิป Gold",
           "locale": "th"
+        },
+        {
+          "description": "Mở khóa vĩnh viễn biểu tượng ủng hộ \"Gold\".",
+          "displayName": "Ủng hộ Gold",
+          "locale": "vi"
+        },
+        {
+          "description": "Anda dapat menggunakan ikon pendukung \"Gold\" secara permanen.",
+          "displayName": "Tip Gold",
+          "locale": "id"
         }
       ],
       "productID": "supporter_icon_gold_ut",
