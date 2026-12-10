@@ -1,0 +1,2 @@
+Uutta tässä versiossa:
+- Lisätty täysi kielituki suomelle, hollannille, ruotsille, tanskalle, puolalle, tšekille ja kreikalle

@@ -71,6 +71,14 @@ LOCALE_MAP = {
     "nb": "nb_NO",
     "hi": "hi_IN",
     "ms": "ms_MY",
+    "nl": "nl_NL",
+    "nl-NL": "nl_NL",
+    "sv": "sv_SE",
+    "da": "da_DK",
+    "fi": "fi_FI",
+    "pl": "pl_PL",
+    "cs": "cs_CZ",
+    "el": "el_GR",
     "fil": "fil_PH",
     "ne": "ne_NP",
 }
@@ -133,7 +141,11 @@ def read_png_dimensions(path: Path) -> tuple[int, int]:
 
 
 def apple_language_for(code: str) -> str:
-    return "nb" if code == "no" else code
+    if code == "no":
+        return "nb"
+    if code == "nl-NL":
+        return "nl"
+    return code
 
 
 def apple_locale_for(code: str) -> str:

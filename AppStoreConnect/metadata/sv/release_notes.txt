@@ -1,0 +1,2 @@
+Nyheter i den här versionen:
+- Fullt språkstöd tillagt för svenska, nederländska, danska, finska, polska, tjeckiska och grekiska

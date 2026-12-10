@@ -1,0 +1,38 @@
+“Mihiraki: PDF Utility” is een veelzijdige tool om PDF-pagina's te ordenen, bewerken en lezen op iPhone en iPad. Ideaal voor studie, werkdocumenten en gedigitaliseerde boeken en manga.
+
+[Belangrijkste functies]
+■ Spreadweergave (Mihiraki)
+Bekijk twee pagina's naast elkaar met volledige ondersteuning voor leesrichting van rechts naar links (RTL), ideaal voor manga en boeken.
+
+■ Geavanceerd splitsen van pagina's
+Splits dubbele pagina's op in afzonderlijke pagina's. Ondersteunt zowel verticaal (links/rechts) als horizontaal (boven/onder) splitsen.
+
+■ Flexibel ordenen en samenvoegen
+Verander de paginavolgorde intuïtief met slepen en neerzetten. Voeg meerdere PDF-bestanden samen, voeg lege pagina's in en draai of verwijder pagina's.
+
+■ Marge bijsnijden
+Verwijder ongewenste scannermarges en randen op geselecteerde pagina's met instelbare marges.
+
+■ Afbeeldingsmap importeren & PDF maken
+Importeer afbeeldingsmappen (scans of foto's) rechtstreeks in de app, pas de volgorde aan en maak een nieuwe PDF.
+
+■ Officiële voorbeeld-PDF's
+Download officiële voorbeeldmanga en -documenten rechtstreeks in de app om direct te testen.
+
+■ Beveiliging & metadata
+Open en exporteer met wachtwoord beveiligde PDF's. Bewerk documenteigenschappen zoals titel, auteur, onderwerp en trefwoorden.
+
+■ Lokale diagnostiek & logboeken
+Voer prestatietests uit en bekijk lokale diagnostische logboeken die 14 dagen op het apparaat worden bewaard. Niets wordt automatisch verzonden.
+
+■ Ontworpen voor iPad & grote schermen
+Ondersteunt sneltoetsen, trackpadnavigatie en multitasking zoals Split View en Slide Over.
+
+■ Volledig scherm & zoom
+Bekijk details met hoge resolutie, knijpzoom (1x–5x) en dubbeltik-zoom.
+
+■ 100% lokale verwerking
+Alle PDF-verwerking vindt volledig op je apparaat plaats. Je documenten worden nooit naar een externe server geüpload.
+
+■ Optionele supporterpictogrammen
+Alle functies voor bewerken en lezen zijn volledig gratis. Met een vrijwillige eenmalige fooi kun je speciale Brons-, Zilver- en Goud-pictogrammen ontgrendelen.

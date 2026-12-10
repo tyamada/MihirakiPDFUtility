@@ -1,0 +1,38 @@
+„Mihiraki: PDF Utility“ je všestranný nástroj pro organizaci, úpravu a čtení stránek PDF na iPhonu a iPadu. Ideální pro studium, pracovní dokumenty i digitalizované knihy a mangu.
+
+[Klíčové funkce]
+■ Zobrazení dvojstránek (Mihiraki)
+Prohlížejte dvě stránky vedle sebe s plnou podporou čtení zprava doleva (RTL) — perfektní pro mangu a knihy.
+
+■ Pokročilé dělení stránek
+Rozdělte dvoustránkové rozložení na jednotlivé stránky svisle (vlevo/vpravo) nebo vodorovně (nahoře/dole).
+
+■ Flexibilní řazení a slučování
+Intuitivně měňte pořadí stránek přetažením. Snadno slučujte více PDF, vkládejte prázdné stránky a otáčejte či mažte stránky.
+
+■ Ořez okrajů
+Odstraňte nežádoucí okraje ze skeneru u vybraných stránek s nastavitelnými okraji.
+
+■ Import složky obrázků a tvorba PDF
+Importujte složky s obrázky (skeny nebo fotky) přímo do aplikace, upravte pořadí a vytvořte nové PDF.
+
+■ Oficiální ukázková PDF
+Stáhněte si oficiální ukázkové mangy a dokumenty přímo v aplikaci a ihned funkce vyzkoušejte.
+
+■ Zabezpečení a metadata
+Otevírejte a exportujte PDF chráněná heslem. Upravujte název, autora, předmět a klíčová slova.
+
+■ Lokální diagnostika a protokoly
+Spouštějte testy výkonu a zobrazujte lokální diagnostické protokoly uchovávané v zařízení po dobu 14 dní. Nic se neodesílá automaticky.
+
+■ Navrženo pro iPad a velké obrazovky
+Podporuje klávesové zkratky, trackpad a multitasking Split View a Slide Over.
+
+■ Náhled na celou obrazovku a přiblížení
+Prohlížejte detaily ve vysokém rozlišení s přiblížením sevřením prstů (1x–5x) i dvojitým klepnutím.
+
+■ 100% lokální zpracování
+Veškeré zpracování PDF probíhá výhradně ve vašem zařízení. Dokumenty se nikdy nenahrávají na externí servery.
+
+■ Volitelné ikony podporovatele
+Všechny funkce úprav a prohlížení jsou zcela zdarma. Dobrovolným jednorázovým spropitným odemknete speciální ikony Bronz, Stříbro a Zlato.

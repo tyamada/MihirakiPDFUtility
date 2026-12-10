@@ -1,0 +1,2 @@
+Nyheder i denne version:
+- Tilføjet fuld sprogunderstøttelse for dansk, nederlandsk, svensk, finsk, polsk, tjekkisk og græsk

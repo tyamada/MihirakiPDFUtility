@@ -1,0 +1,38 @@
+“Mihiraki: PDF Utility” on monipuolinen työkalu PDF-sivujen järjestämiseen, muokkaamiseen ja lukemiseen iPhonella ja iPadilla. Ihanteellinen opiskeluun, työdokumentteihin sekä digitoituihin kirjoihin ja mangaan.
+
+[Tärkeimmät ominaisuudet]
+■ Aukeamanäkymä (Mihiraki)
+Katsele kahta sivua rinnakkain täydellä oikealta vasemmalle (RTL) -lukusuunnan tuella — täydellinen mangalle ja kirjoille.
+
+■ Monipuolinen sivujen jakaminen
+Jaa kahden sivun aukeamat erillisiksi yksittäisiksi sivuiksi pystysuunnassa (vasen/oikea) tai vaakasuunnassa (ylä/ala).
+
+■ Joustava järjestely ja yhdistäminen
+Järjestä sivut uudelleen vetämällä ja pudottamalla. Yhdistä useita PDF-tiedostoja, lisää tyhjiä sivuja sekä kierrä tai poista sivuja.
+
+■ Reunusten rajaus
+Poista skannerin ylimääräiset marginaalit ja reunat valituilta sivuilta säädettävillä marginaaleilla.
+
+■ Kuvakansion tuonti ja PDF:n luonti
+Tuo kuvakansioita (skannaukset tai valokuvat) suoraan sovellukseen, järjestä sivut ja luo uusi PDF.
+
+■ Viralliset esimerkkipdf:t
+Lataa virallisia esimerkkimangoja ja asiakirjoja suoraan sovelluksessa ja kokeile toimintoja heti.
+
+■ Suojaus ja metatiedot
+Avaa ja vie salasanasuojattuja PDF-tiedostoja. Muokkaa otsikkoa, tekijää, aihetta ja avainsanoja.
+
+■ Paikallinen diagnostiikka ja lokit
+Suorita suorituskykytestejä ja tarkastele paikallisia diagnostiikkalokeja, joita säilytetään laitteessa 14 päivää. Mitään ei lähetetä automaattisesti.
+
+■ Suunniteltu iPadille ja suurille näytöille
+Tukee näppäimistöoikoteitä, ohjauslevyä sekä Split View- ja Slide Over -moniajoa.
+
+■ Koko näytön esikatselu ja zoomaus
+Tarkastele yksityiskohtia tarkalla piirrolla, nipistyszoomilla (1x–5x) ja kaksoisnapautuksella.
+
+■ 100 % paikallinen käsittely
+Kaikki PDF-käsittely tapahtuu kokonaan laitteellasi. Asiakirjojasi ei koskaan ladata ulkoisille palvelimille.
+
+■ Valinnaiset tukijakuvakkeet
+Kaikki muokkaus- ja lukutoiminnot ovat täysin ilmaisia. Valinnaisella kertatipillä voit avata Pronssi-, Hopea- ja Kulta-sovelluskuvakkeet.

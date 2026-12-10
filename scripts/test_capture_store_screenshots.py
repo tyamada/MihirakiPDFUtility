@@ -44,6 +44,12 @@ class CaptureStoreScreenshotsTests(unittest.TestCase):
         self.assertIn("spread", args)
         self.assertIn("-screenshotSuppressBadgeToast", args)
 
+    def test_build_launch_arguments_maps_nl_nl_to_nl(self):
+        args = css.build_launch_arguments("nl-NL", None, "auto", rtl=False)
+        self.assertIn("(nl)", args)
+        self.assertIn("nl_NL", args)
+        self.assertIn("false", args)
+
     def test_read_png_dimensions(self):
         with tempfile.TemporaryDirectory() as tmp:
             png = Path(tmp) / "dummy.png"

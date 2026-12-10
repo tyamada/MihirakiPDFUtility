@@ -1,0 +1,38 @@
+„Mihiraki: PDF Utility” to wszechstronne narzędzie do porządkowania, edycji i czytania stron PDF na iPhonie oraz iPadzie. Idealne do nauki, dokumentów służbowych oraz zdigitalizowanych książek i mang.
+
+[Najważniejsze funkcje]
+■ Widok rozkładówki (Mihiraki)
+Przeglądaj dwie strony obok siebie z pełną obsługą kierunku czytania od prawej do lewej (RTL) — idealne do mang i książek.
+
+■ Zaawansowane dzielenie stron
+Dziel dwustronicowe rozkładówki na pojedyncze strony w pionie (lewo/prawo) lub w poziomie (góra/dół).
+
+■ Elastyczne przestawianie i łączenie
+Intuicyjnie zmieniaj kolejność stron metodą przeciągnij i upuść. Łącz wiele plików PDF, wstawiaj puste strony oraz obracaj i usuwaj strony.
+
+■ Przycinanie marginesów
+Usuwaj zbędne marginesy i ramki skanera na wybranych stronach z regulowanymi wartościami.
+
+■ Import folderu obrazów i tworzenie PDF
+Importuj foldery obrazów (skany lub zdjęcia) bezpośrednio do aplikacji, ustaw kolejność stron i wygeneruj nowy dokument PDF.
+
+■ Oficjalne przykładowe pliki PDF
+Pobieraj oficjalne przykładowe mangi i dokumenty bezpośrednio w aplikacji, aby od razu wypróbować funkcje.
+
+■ Zabezpieczenia i metadane
+Otwieraj i eksportuj pliki PDF chronione hasłem. Edytuj tytuł, autora, temat i słowa kluczowe dokumentu.
+
+■ Lokalna diagnostyka i dzienniki
+Uruchamiaj testy wydajności i przeglądaj lokalne dzienniki przechowywane na urządzeniu przez 14 dni. Nic nie jest wysyłane automatycznie.
+
+■ Stworzone dla iPada i dużych ekranów
+Obsługuje skróty klawiszowe, gładzik oraz wielozadaniowość Split View i Slide Over.
+
+■ Podgląd pełnoekranowy i powiększanie
+Sprawdzaj detale w wysokiej rozdzielczości za pomocą szczypania (1x–5x) i podwójnego stuknięcia.
+
+■ 100% przetwarzania na urządzeniu
+Całe przetwarzanie PDF odbywa się lokalnie na Twoim urządzeniu. Dokumenty nigdy nie są przesyłane na zewnętrzne serwery.
+
+■ Opcjonalne ikony wsparcia
+Wszystkie funkcje edycji i przeglądania PDF są całkowicie bezpłatne. Dobrowolny jednorazowy napiwek odblokowuje specjalne ikony Brąz, Srebro i Złoto.

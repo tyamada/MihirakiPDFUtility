@@ -1,0 +1,38 @@
+“Mihiraki: PDF Utility” är ett mångsidigt verktyg för att organisera, redigera och läsa PDF-sidor på iPhone och iPad. Perfekt för studier, arbetsdokument samt digitala böcker och manga.
+
+[Huvudfunktioner]
+■ Uppslagsvy (Mihiraki)
+Visa två sidor bredvid varandra med fullt stöd för läsriktning från höger till vänster (RTL), perfekt för manga och böcker.
+
+■ Avancerad siddelning
+Dela tvåsidiga uppslag i enskilda sidor. Stöder både vertikal (vänster/höger) och horisontell (överkant/underkant) delning.
+
+■ Flexibel sortering och sammanslagning
+Ändra sidordning intuitivt med dra och släpp. Slå ihop flera PDF-filer, infoga tomma sidor samt rotera eller radera sidor.
+
+■ Marginalbeskärning
+Beskär oönskade skannermarginaler och kanter på valda sidor med anpassningsbara marginaler.
+
+■ Importera bildmapp och skapa PDF
+Importera bildmappar (skanningar eller foton) direkt i appen, justera sidordningen och skapa en ny PDF.
+
+■ Officiella exempel-PDF:er
+Ladda ner officiella exempel på manga och dokument direkt i appen för att prova direkt.
+
+■ Säkerhet och metadata
+Öppna och exportera lösenordsskyddade PDF-filer. Redigera dokumentegenskaper som titel, författare, ämne och nyckelord.
+
+■ Lokal diagnostik och loggar
+Kör prestandatester och visa lokala diagnostikloggar som sparas på enheten i 14 dagar. Inget skickas automatiskt.
+
+■ Byggd för iPad och stora skärmar
+Stöder kortkommandon, styrplatta och multitasking som Split View och Slide Over.
+
+■ Helskärmsvisning och zoom
+Granska detaljer med hög upplösning, nypzoom (1x–5x) och dubbeltryckszoom.
+
+■ 100 % lokal bearbetning
+All PDF-bearbetning sker helt på din enhet. Dina dokument laddas aldrig upp till någon extern server.
+
+■ Valfria supporterikoner
+Alla redigerings- och visningsfunktioner är helt gratis. Valfri engångsdricks låser upp speciella Brons-, Silver- och Guld-ikoner.

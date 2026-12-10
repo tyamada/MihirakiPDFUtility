@@ -91,6 +91,41 @@
           "description": "Gunakan ikon penyokong \"Gangsa\" secara kekal.",
           "displayName": "Tip Gangsa",
           "locale": "ms"
+        },
+        {
+          "description": "Gebruik het supporterpictogram 'Brons' permanent.",
+          "displayName": "Brons-fooi",
+          "locale": "nl"
+        },
+        {
+          "description": "Använd supporterikonen \"Brons\" permanent.",
+          "displayName": "Bronsdricks",
+          "locale": "sv"
+        },
+        {
+          "description": "Brug supporterikonet \"Bronze\" permanent.",
+          "displayName": "Bronzedrikkepenge",
+          "locale": "da"
+        },
+        {
+          "description": "Käytä Pronssi-tukijakuvaketta pysyvästi.",
+          "displayName": "Pronssitippi",
+          "locale": "fi"
+        },
+        {
+          "description": "Używaj ikony wsparcia „Brąz” na stałe.",
+          "displayName": "Brązowy napiwek",
+          "locale": "pl"
+        },
+        {
+          "description": "Používejte ikonu podporovatele „Bronz“ trvale.",
+          "displayName": "Bronzové spropitné",
+          "locale": "cs"
+        },
+        {
+          "description": "Μόνιμη χρήση του εικονιδίου υποστηρικτή «Χάλκινο».",
+          "displayName": "Χάλκινο φιλοδώρημα",
+          "locale": "el"
         }
       ],
       "productID": "supporter_icon_bronze_ut",
@@ -177,6 +212,41 @@
           "description": "Gunakan ikon penyokong \"Perak\" secara kekal.",
           "displayName": "Tip Perak",
           "locale": "ms"
+        },
+        {
+          "description": "Gebruik het supporterpictogram 'Zilver' permanent.",
+          "displayName": "Zilver-fooi",
+          "locale": "nl"
+        },
+        {
+          "description": "Använd supporterikonen \"Silver\" permanent.",
+          "displayName": "Silverdricks",
+          "locale": "sv"
+        },
+        {
+          "description": "Brug supporterikonet \"Sølv\" permanent.",
+          "displayName": "Sølvdrikkepenge",
+          "locale": "da"
+        },
+        {
+          "description": "Käytä Hopea-tukijakuvaketta pysyvästi.",
+          "displayName": "Hopeatippi",
+          "locale": "fi"
+        },
+        {
+          "description": "Używaj ikony wsparcia „Srebro” na stałe.",
+          "displayName": "Srebrny napiwek",
+          "locale": "pl"
+        },
+        {
+          "description": "Používejte ikonu podporovatele „Stříbro“ trvale.",
+          "displayName": "Stříbrné spropitné",
+          "locale": "cs"
+        },
+        {
+          "description": "Μόνιμη χρήση του εικονιδίου υποστηρικτή «Ασημένιο».",
+          "displayName": "Ασημένιο φιλοδώρημα",
+          "locale": "el"
         }
       ],
       "productID": "supporter_icon_silver_ut",
@@ -263,6 +333,41 @@
           "description": "Gunakan ikon penyokong \"Emas\" secara kekal.",
           "displayName": "Tip Emas",
           "locale": "ms"
+        },
+        {
+          "description": "Gebruik het supporterpictogram 'Goud' permanent.",
+          "displayName": "Goud-fooi",
+          "locale": "nl"
+        },
+        {
+          "description": "Använd supporterikonen \"Guld\" permanent.",
+          "displayName": "Gulddricks",
+          "locale": "sv"
+        },
+        {
+          "description": "Brug supporterikonet \"Guld\" permanent.",
+          "displayName": "Gulddrikkepenge",
+          "locale": "da"
+        },
+        {
+          "description": "Käytä Kulta-tukijakuvaketta pysyvästi.",
+          "displayName": "Kultatippi",
+          "locale": "fi"
+        },
+        {
+          "description": "Używaj ikony wsparcia „Złoto” na stałe.",
+          "displayName": "Złoty napiwek",
+          "locale": "pl"
+        },
+        {
+          "description": "Používejte ikonu podporovatele „Zlato“ trvale.",
+          "displayName": "Zlaté spropitné",
+          "locale": "cs"
+        },
+        {
+          "description": "Μόνιμη χρήση του εικονιδίου υποστηρικτή «Χρυσό».",
+          "displayName": "Χρυσό φιλοδώρημα",
+          "locale": "el"
         }
       ],
       "productID": "supporter_icon_gold_ut",

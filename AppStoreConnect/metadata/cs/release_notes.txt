@@ -1,0 +1,2 @@
+Novinky v této verzi:
+- Přidána plná podpora češtiny, nizozemštiny, švédštiny, dánštiny, finštiny, polštiny a řečtiny

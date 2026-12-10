@@ -162,6 +162,13 @@
 				nb,
 				hi,
 				ms,
+				nl,
+				sv,
+				da,
+				fi,
+				pl,
+				cs,
+				el,
 			);
 			mainGroup = A40000000000000000000001;
 			preferredProjectObjectVersion = 77;

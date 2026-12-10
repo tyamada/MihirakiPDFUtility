@@ -5,7 +5,25 @@
       "comment" : "Bundle display name",
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mihiraki: PDF Utility"
@@ -23,6 +41,12 @@
             "value" : "MihirakiPDFUtility"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
         "fil" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -30,6 +54,12 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "hi" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mihiraki: PDF Utility"
@@ -59,10 +89,34 @@
             "value" : "MihirakiPDFUtility"
           }
         },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
         "ne" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "MihirakiPDFUtility"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
           }
         },
         "pt" : {
@@ -71,7 +125,25 @@
             "value" : "MihirakiPDFUtility"
           }
         },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
         "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "zh-HK" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "MihirakiPDFUtility"
@@ -88,36 +160,6 @@
             "state" : "machine_translated",
             "value" : "MihirakiPDFUtility"
           }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "MihirakiPDFUtility"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mihiraki: PDF Utility"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mihiraki: PDF Utility"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mihiraki: PDF Utility"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mihiraki: PDF Utility"
-          }
         }
       }
     },
@@ -125,9 +167,27 @@
       "comment" : "Bundle name",
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "MihirakiPDFUtility"
           }
         },
@@ -143,6 +203,12 @@
             "value" : "MihirakiPDFUtility"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
         "fil" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -152,6 +218,12 @@
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "MihirakiPDFUtility"
           }
         },
@@ -179,9 +251,33 @@
             "value" : "MihirakiPDFUtility"
           }
         },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
         "ne" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "MihirakiPDFUtility"
           }
         },
@@ -191,7 +287,25 @@
             "value" : "MihirakiPDFUtility"
           }
         },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
         "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "zh-HK" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "MihirakiPDFUtility"
@@ -206,36 +320,6 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "MihirakiPDFUtility"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "MihirakiPDFUtility"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MihirakiPDFUtility"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MihirakiPDFUtility"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MihirakiPDFUtility"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
             "value" : "MihirakiPDFUtility"
           }
         }
@@ -245,9 +329,27 @@
       "comment" : "Copyright (human-readable)",
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "© 2026 Takuma Yamada"
           }
         },
@@ -263,6 +365,12 @@
             "value" : "© 2026 Takuma Yamada"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
         "fil" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -272,6 +380,12 @@
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "© 2026 Takuma Yamada"
           }
         },
@@ -299,9 +413,33 @@
             "value" : "© 2026 Takuma Yamada"
           }
         },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
         "ne" : {
           "stringUnit" : {
             "state" : "machine_translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "© 2026 Takuma Yamada"
           }
         },
@@ -311,7 +449,25 @@
             "value" : "© 2026 Takuma Yamada"
           }
         },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
         "vi" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "zh-HK" : {
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "© 2026 Takuma Yamada"
@@ -326,36 +482,6 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "© 2026 Takuma Yamada"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "© 2026 Takuma Yamada"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2026 Takuma Yamada"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2026 Takuma Yamada"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2026 Takuma Yamada"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
             "value" : "© 2026 Takuma Yamada"
           }
         }

@@ -1,0 +1,2 @@
+Co nowego w tej wersji:
+- Dodano pełną obsługę języka polskiego, niderlandzkiego, szwedzkiego, duńskiego, fińskiego, czeskiego i greckiego

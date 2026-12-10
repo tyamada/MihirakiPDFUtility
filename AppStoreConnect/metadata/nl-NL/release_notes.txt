@@ -1,0 +1,2 @@
+Nieuw in deze versie:
+- Volledige ondersteuning toegevoegd voor Nederlands, Zweeds, Deens, Fins, Pools, Tsjechisch en Grieks
