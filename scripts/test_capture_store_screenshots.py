@@ -50,6 +50,11 @@ class CaptureStoreScreenshotsTests(unittest.TestCase):
         self.assertIn("nl_NL", args)
         self.assertIn("false", args)
 
+    def test_build_launch_arguments_maps_ar_sa_to_ar(self):
+        args = css.build_launch_arguments("ar-SA", None, "auto", rtl=True)
+        self.assertIn("(ar)", args)
+        self.assertIn("ar_SA", args)
+
     def test_read_png_dimensions(self):
         with tempfile.TemporaryDirectory() as tmp:
             png = Path(tmp) / "dummy.png"

@@ -169,6 +169,8 @@
 				pl,
 				cs,
 				el,
+				ar,
+				tr,
 			);
 			mainGroup = A40000000000000000000001;
 			preferredProjectObjectVersion = 77;

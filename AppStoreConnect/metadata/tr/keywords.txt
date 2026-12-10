@@ -1,0 +1,1 @@
+pdf,çift sayfa,birleştir,böl,sırala,manga,döndür,kırp,düzenleyici,okuyucu,tarayıcı,önizleme,belge

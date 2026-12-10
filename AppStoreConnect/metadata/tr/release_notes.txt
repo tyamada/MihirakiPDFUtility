@@ -1,0 +1,2 @@
+Bu sürümdeki yenilikler:
+- Uygulama arayüzü için tam Türkçe ve Arapça (RTL destekli) dil desteği eklendi

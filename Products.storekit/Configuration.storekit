@@ -126,6 +126,16 @@
           "description": "Μόνιμη χρήση του εικονιδίου υποστηρικτή «Χάλκινο».",
           "displayName": "Χάλκινο φιλοδώρημα",
           "locale": "el"
+        },
+        {
+          "description": "استخدم أيقونة الداعم \"برونزي\" بشكل دائم.",
+          "displayName": "إكرامية برونزية",
+          "locale": "ar"
+        },
+        {
+          "description": "\"Bronz\" destekçi simgesini kalıcı olarak kullanın.",
+          "displayName": "Bronz Bahşiş",
+          "locale": "tr"
         }
       ],
       "productID": "supporter_icon_bronze_ut",
@@ -247,6 +257,16 @@
           "description": "Μόνιμη χρήση του εικονιδίου υποστηρικτή «Ασημένιο».",
           "displayName": "Ασημένιο φιλοδώρημα",
           "locale": "el"
+        },
+        {
+          "description": "استخدم أيقونة الداعم \"فضي\" بشكل دائم.",
+          "displayName": "إكرامية فضية",
+          "locale": "ar"
+        },
+        {
+          "description": "\"Gümüş\" destekçi simgesini kalıcı olarak kullanın.",
+          "displayName": "Gümüş Bahşiş",
+          "locale": "tr"
         }
       ],
       "productID": "supporter_icon_silver_ut",
@@ -368,6 +388,16 @@
           "description": "Μόνιμη χρήση του εικονιδίου υποστηρικτή «Χρυσό».",
           "displayName": "Χρυσό φιλοδώρημα",
           "locale": "el"
+        },
+        {
+          "description": "استخدم أيقونة الداعم \"ذهبي\" بشكل دائم.",
+          "displayName": "إكرامية ذهبية",
+          "locale": "ar"
+        },
+        {
+          "description": "\"Altın\" destekçi simgesini kalıcı olarak kullanın.",
+          "displayName": "Altın Bahşiş",
+          "locale": "tr"
         }
       ],
       "productID": "supporter_icon_gold_ut",

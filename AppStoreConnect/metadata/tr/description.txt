@@ -1,0 +1,38 @@
+“Mihiraki: PDF Utility”, iPhone ve iPad'inizde PDF sayfalarını düzenlemek, organize etmek ve okumak için çok yönlü bir araçtır. Ders notları, iş belgeleri ve dijital kitaplar ile mangalar için idealdir.
+
+[Temel Özellikler]
+■ Çift Sayfa (Mihiraki) Görünümü
+Sağdan sola (RTL) okuma yönü desteğiyle iki sayfayı yan yana görüntüleyin — manga ve kitaplar için mükemmel.
+
+■ Gelişmiş Sayfa Bölme
+Çift sayfalı taramaları dikey (sol/sağ) veya yatay (üst/alt) olarak ayrı tek sayfalara bölün.
+
+■ Esnek Sıralama ve Birleştirme
+Sürükle ve bırak ile sayfaları kolayca yeniden sıralayın. Birden fazla PDF dosyasını birleştirin, boş sayfa ekleyin, sayfaları döndürün veya silin.
+
+■ Kenar Boşluğu Kırpma
+Seçili sayfalardaki istenmeyen tarayıcı kenar boşluklarını özelleştirilebilir ölçülerle kırpın.
+
+■ Görüntü Klasörü İçe Aktarma ve PDF Oluşturma
+Görüntü klasörlerini (taramalar veya fotoğraflar) doğrudan içe aktarın, sayfa sırasını ayarlayın ve yeni bir PDF oluşturun.
+
+■ Resmi Örnek PDF'ler
+Çift sayfa görünümünü ve düzenleme özelliklerini hemen denemek için resmi örnek manga ve belgeleri uygulama içinden indirin.
+
+■ Güvenlik ve Meta Veriler
+Parola korumalı PDF'leri açın ve dışa aktarın. Başlık, yazar, konu ve anahtar kelimeleri düzenleyin.
+
+■ Cihaz İçi Tanılama ve Günlükler
+Performans testleri çalıştırın ve cihazınızda 14 gün saklanan yerel tanılama günlüklerini inceleyin. Hiçbir veri otomatik gönderilmez.
+
+■ iPad ve Büyük Ekranlar İçin Tasarlandı
+Klavye kısayolları, izleme dörtgeni ve Split View / Slide Over çoklu görev özelliklerini destekler.
+
+■ Tam Ekran Önizleme ve Yakınlaştırma
+Yüksek çözünürlüklü görüntüleme, kıstırarak yakınlaştırma (1x–5x) ve çift dokunma ile detayları inceleyin.
+
+■ %100 Cihaz İçi İşleme
+Tüm PDF işlemleri tamamen cihazınızda gerçekleşir. Belgeleriniz hiçbir harici sunucuya yüklenmez.
+
+■ İsteğe Bağlı Destekçi Simgeleri
+Tüm PDF düzenleme ve görüntüleme özellikleri tamamen ücretsizdir. Geliştirmeyi desteklemek isterseniz isteğe bağlı tek seferlik bahşişle özel Bronz, Gümüş ve Altın simgelerin kilidini açabilirsiniz.

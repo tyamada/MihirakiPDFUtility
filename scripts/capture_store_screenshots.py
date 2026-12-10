@@ -79,6 +79,9 @@ LOCALE_MAP = {
     "pl": "pl_PL",
     "cs": "cs_CZ",
     "el": "el_GR",
+    "ar": "ar_SA",
+    "ar-SA": "ar_SA",
+    "tr": "tr_TR",
     "fil": "fil_PH",
     "ne": "ne_NP",
 }
@@ -145,6 +148,8 @@ def apple_language_for(code: str) -> str:
         return "nb"
     if code == "nl-NL":
         return "nl"
+    if code == "ar-SA":
+        return "ar"
     return code
 
 
