@@ -593,6 +593,33 @@ struct ContentView: View {
             }
         }
         .task {
+            #if DEBUG
+            let args = ProcessInfo.processInfo.arguments
+            if let pdfIdx = args.firstIndex(of: "-screenshotPDF"),
+               args.indices.contains(pdfIdx + 1) {
+                let pdfURL = URL(fileURLWithPath: args[pdfIdx + 1])
+                if FileManager.default.fileExists(atPath: pdfURL.path) {
+                    _ = model.open(pdfURL)
+                }
+            }
+            if let modeIdx = args.firstIndex(of: "-screenshotViewMode"),
+               args.indices.contains(modeIdx + 1),
+               let parsedMode = MainViewMode(rawValue: args[modeIdx + 1]) {
+                viewMode = parsedMode
+            }
+            if let rtlIdx = args.firstIndex(of: "-screenshotRTL"),
+               args.indices.contains(rtlIdx + 1) {
+                let rtlFlag = args[rtlIdx + 1].lowercased()
+                if rtlFlag == "true" || rtlFlag == "1" || rtlFlag == "false" || rtlFlag == "0" {
+                    var preferences = model.documentDetails.viewerPreferences
+                    preferences.setReadingDirection((rtlFlag == "true" || rtlFlag == "1") ? .rightToLeft : .leftToRight)
+                    model.updateViewerPreferences(preferences)
+                }
+            }
+            if args.contains("-screenshotSuppressBadgeToast") {
+                return
+            }
+            #endif
             withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
                 badgeManager.checkAndClaimEligibleBadges()
             }
