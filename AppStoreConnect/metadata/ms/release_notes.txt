@@ -1,0 +1,2 @@
+Perkara Baharu dalam versi ini:
+- Menambah sokongan penuh Bahasa Melayu, Bahasa Norway (Bokmål) dan Bahasa Hindi untuk antara muka aplikasi

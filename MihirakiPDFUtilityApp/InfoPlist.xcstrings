@@ -100,6 +100,24 @@
             "state" : "translated",
             "value" : "Mihiraki: PDF Utility"
           }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mihiraki: PDF Utility"
+          }
         }
       }
     },
@@ -202,6 +220,24 @@
             "state" : "translated",
             "value" : "MihirakiPDFUtility"
           }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MihirakiPDFUtility"
+          }
         }
       }
     },
@@ -300,6 +336,24 @@
           }
         },
         "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Takuma Yamada"
+          }
+        },
+        "nb" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "© 2026 Takuma Yamada"

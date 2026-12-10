@@ -1,0 +1,38 @@
+“Mihiraki: PDF Utility” ialah alat serba guna untuk menyusun, mengedit dan membaca halaman PDF pada iPhone dan iPad anda. Sesuai untuk pembelajaran, dokumen kerja serta buku dan manga digital.
+
+[Ciri Utama]
+■ Paparan Spread (Mihiraki)
+Lihat dua halaman bersebelahan dengan sokongan penuh arah bacaan Kanan ke Kiri (RTL), amat sesuai untuk manga dan buku.
+
+■ Pemisahan Halaman Lanjutan
+Pisahkan spread dua halaman kepada halaman tunggal berasingan. Menyokong pemisahan menegak (kiri/kanan) dan mendatar (atas/bawah).
+
+■ Susun Semula & Gabungan Fleksibel
+Susun semula halaman secara intuitif melalui seret dan lepas. Gabungkan berbilang fail PDF, sisipkan halaman kosong, serta putar atau padam halaman dengan mudah.
+
+■ Pemangkasan Jidar
+Potong jidar dan sempadan pengimbas yang tidak diingini pada halaman pilihan dengan tetapan jidar boleh laras.
+
+■ Import Folder Imej & Cipta PDF
+Import folder imej (imbasan atau foto) terus ke dalam aplikasi, laraskan susunan halaman dan jana dokumen PDF baharu.
+
+■ PDF Sampel Rasmi
+Muat turun manga dan dokumen sampel rasmi terus dalam aplikasi untuk mencuba paparan spread dan ciri pengeditan serta-merta.
+
+■ Keselamatan & Metadata
+Buka dan eksport PDF yang dilindungi kata laluan. Edit sifat dokumen termasuk tajuk, pengarang, subjek dan kata kunci.
+
+■ Diagnostik & Log Audit Pada Peranti
+Jalankan ujian prestasi dan lihat log diagnostik setempat yang disimpan pada peranti anda selama 14 hari. Tiada data dihantar secara automatik, dan data peribadi atau kandungan PDF tidak pernah disertakan.
+
+■ Direka untuk iPad & Skrin Besar
+Menyokong pintasan papan kekunci perkakasan, navigasi pad jejak serta ciri berbilang tugas seperti Split View dan Slide Over pada iPad.
+
+■ Pratonton Skrin Penuh & Zum
+Teliti perincian halus dengan pemaparan beresolusi tinggi, zum cubit (1x–5x) dan zum ketik dua kali.
+
+■ 100% Pemprosesan Pada Peranti
+Semua pemprosesan PDF berlaku sepenuhnya pada peranti anda. Dokumen anda tidak pernah dimuat naik ke mana-mana pelayan luaran.
+
+■ Ikon Penyokong Pilihan
+Semua ciri pengeditan dan paparan PDF adalah percuma sepenuhnya. Tip penyokong sekali bayar secara pilihan tersedia untuk membuka kunci ikon aplikasi khas Gangsa, Perak dan Emas jika anda ingin menyokong pembangunan.

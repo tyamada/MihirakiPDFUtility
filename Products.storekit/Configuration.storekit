@@ -76,6 +76,21 @@
           "description": "Anda dapat menggunakan ikon pendukung \"Bronze\" secara permanen.",
           "displayName": "Tip Bronze",
           "locale": "id"
+        },
+        {
+          "description": "Bruk supporterikonet «Bronse» permanent.",
+          "displayName": "Bronsetips",
+          "locale": "nb"
+        },
+        {
+          "description": "\"ब्रॉन्ज़\" सपोर्टर आइकन को स्थायी रूप से उपयोग करें।",
+          "displayName": "ब्रॉन्ज़ टिप",
+          "locale": "hi"
+        },
+        {
+          "description": "Gunakan ikon penyokong \"Gangsa\" secara kekal.",
+          "displayName": "Tip Gangsa",
+          "locale": "ms"
         }
       ],
       "productID": "supporter_icon_bronze_ut",
@@ -147,6 +162,21 @@
           "description": "Anda dapat menggunakan ikon pendukung \"Silver\" secara permanen.",
           "displayName": "Tip Silver",
           "locale": "id"
+        },
+        {
+          "description": "Bruk supporterikonet «Sølv» permanent.",
+          "displayName": "Sølvtips",
+          "locale": "nb"
+        },
+        {
+          "description": "\"सिल्वर\" सपोर्टर आइकन को स्थायी रूप से उपयोग करें।",
+          "displayName": "सिल्वर टिप",
+          "locale": "hi"
+        },
+        {
+          "description": "Gunakan ikon penyokong \"Perak\" secara kekal.",
+          "displayName": "Tip Perak",
+          "locale": "ms"
         }
       ],
       "productID": "supporter_icon_silver_ut",
@@ -218,6 +248,21 @@
           "description": "Anda dapat menggunakan ikon pendukung \"Gold\" secara permanen.",
           "displayName": "Tip Gold",
           "locale": "id"
+        },
+        {
+          "description": "Bruk supporterikonet «Gull» permanent.",
+          "displayName": "Gulltips",
+          "locale": "nb"
+        },
+        {
+          "description": "\"गोल्ड\" सपोर्टर आइकन को स्थायी रूप से उपयोग करें।",
+          "displayName": "गोल्ड टिप",
+          "locale": "hi"
+        },
+        {
+          "description": "Gunakan ikon penyokong \"Emas\" secara kekal.",
+          "displayName": "Tip Emas",
+          "locale": "ms"
         }
       ],
       "productID": "supporter_icon_gold_ut",
