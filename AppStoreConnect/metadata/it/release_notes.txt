@@ -1,3 +1,3 @@
-Novità nella versione 1.0.8:
-- Aggiunte schede App Store e screenshot localizzati in cinese semplificato, spagnolo (Spagna e Messico), portoghese (Brasile), vietnamita e indonesiano
-- Disponibilità estesa a 27 paesi e regioni
+Novità nella versione 1.0.9:
+- Aggiunto il supporto completo per 12 nuove lingue: norvegese, hindi, malese, olandese, svedese, danese, finlandese, polacco, ceco, greco, arabo (con layout RTL) e turco (27 lingue UI in totale)
+- Disponibilità estesa a 43 paesi e aree geografiche
