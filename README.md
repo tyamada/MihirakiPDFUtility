@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-Available on the [App Store](https://apps.apple.com/app/id6814705870) in 43 countries/regions (as of December 14, 2026; iOS 1.0.9 is live with 27-language UI and 26 App Store localizations, across 43 countries/regions including Wave 3B additions: Netherlands, Belgium, Austria, Ireland, Finland, Greece, Sweden, Denmark, Poland, Czech Republic, Chile, Colombia, Peru, Argentina, UAE, and Saudi Arabia). See the [latest Wave 3B expansion plan & backlog (Japanese)](planning/2026-12-10-wave3b-and-parity-plan/00-plan-and-backlog-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
+Available on the [App Store](https://apps.apple.com/app/id6814705870) in 67 countries/regions (as of December 17, 2026; iOS 1.0.9 is live with 27-language UI and 26 App Store/IAP localizations, covering all 27 EU member states plus Wave 4 additions including Turkey, Israel, South Africa, Qatar, Kuwait, Egypt, Iceland, Ukraine, Pakistan, Sri Lanka, Uruguay, and Ecuador). See the [latest Wave 4 expansion plan & audit (Japanese)](planning/2026-12-16-wave3a-d7-and-wave4-plan/00-d7-and-wave4-plan-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
 
 English | [日本語](README_ja.md)
 
