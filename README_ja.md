@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-現在、67の国・地域（EU加盟27か国すべて、およびトルコ・イスラエル・南アフリカ・カタール・クウェート・エジプト・アイスランド・ウクライナ・パキスタン・スリランカ・ウルグアイ・エクアドル等を含む）で [App Store](https://apps.apple.com/app/id6814705870) にて配信中です（2026年12月17日時点・iOS `1.0.9` 公開中・27言語UI／26ストア言語／26 IAP言語対応）。最新の配信計画・実績記録は[Wave 4 配信拡大計画](planning/2026-12-16-wave3a-d7-and-wave4-plan/00-d7-and-wave4-plan-ja.md)、2026-11-23時点の公開記録は[公開準備記録](docs/PUBLICATION_STATUS_20261123.ja.md)を参照してください。
+現在、世界172の国・地域で [App Store](https://apps.apple.com/app/id6814705870) にて配信中です（2026年12月19日時点・iOS `1.0.9` 公開中・27言語UI／26ストア＆IAP言語／27言語サポートページ対応、中国本土・ロシア・ベラルーシを除く全地域へ展開完了）。最新の配信計画・実績記録は[Wave 5 世界展開記録](planning/2026-12-18-wave5-global-plan/00-wave5-global-plan-ja.md)、2026-11-23時点の公開記録は[公開準備記録](docs/PUBLICATION_STATUS_20261123.ja.md)を参照してください。
 
 [English](README.md) | 日本語
 
