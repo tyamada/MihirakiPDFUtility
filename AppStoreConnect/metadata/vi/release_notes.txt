@@ -1,3 +1,3 @@
-Có gì mới trong 1.0.9:
-- Hỗ trợ đầy đủ 12 ngôn ngữ mới: Na Uy, Hindi, Mã Lai, Hà Lan, Thụy Điển, Đan Mạch, Phần Lan, Ba Lan, Séc, Hy Lạp, Ả Rập (hỗ trợ bố cục RTL) và Thổ Nhĩ Kỳ (tổng 27 ngôn ngữ giao diện)
-- Mở rộng phát hành ra 43 quốc gia và vùng lãnh thổ
+What's New in 1.0.10:
+- Added 7 new UI and App Store languages: Romanian, Hungarian, Ukrainian, Hebrew (RTL), Slovak, Croatian, and Catalan (now 34 UI languages and 33 App Store languages)
+- Improved App Store search keywords and metadata

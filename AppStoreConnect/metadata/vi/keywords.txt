@@ -1,1 +1,1 @@
-pdf,trang doi,gop,tach,sap xep,manga,xoay,cat le,chinh sua,doc pdf,tai lieu
+ghép,sắp xếp,trang đôi,truyện tranh,manga,xoay,cắt lề,xóa,chỉnh sửa,đọc,quét,ảnh,ngoại tuyến,miễn phí,sách

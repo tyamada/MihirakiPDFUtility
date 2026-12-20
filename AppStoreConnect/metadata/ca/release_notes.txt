@@ -1,0 +1,2 @@
+Novetats a la versió 1.0.10:
+- Afegit suport complet per al català, romanès, hongarès, ucraïnès, hebreu (RTL), eslovac i croat (34 idiomes d'interfície)

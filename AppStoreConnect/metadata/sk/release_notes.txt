@@ -1,0 +1,2 @@
+Novinky vo verzii 1.0.10:
+- Pridaná plná podpora slovenčiny, rumunčiny, maďarčiny, ukrajinčiny, hebrejčiny (RTL), chorvátčiny a katalánčiny (34 jazykov)

@@ -1,3 +1,3 @@
-Novedades en la versión 1.0.9:
-- Se agregó compatibilidad completa con 12 nuevos idiomas: noruego, hindi, malayo, neerlandés, sueco, danés, finés, polaco, checo, griego, árabe (con diseño RTL) y turco (27 idiomas en total)
-- Disponibilidad ampliada a 43 países y regiones
+What's New in 1.0.10:
+- Added 7 new UI and App Store languages: Romanian, Hungarian, Ukrainian, Hebrew (RTL), Slovak, Croatian, and Catalan (now 34 UI languages and 33 App Store languages)
+- Improved App Store search keywords and metadata

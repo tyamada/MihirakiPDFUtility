@@ -1,1 +1,1 @@
-pdf,rozkładówka,łącz,dziel,układaj,manga,obróć,przytnij,edytor,czytnik,skaner,podgląd,dokument
+łącz,manga,komiks,obróć,przytnij,usuń,edytor,czytnik,skaner,podgląd,dokument,offline,darmowy,book

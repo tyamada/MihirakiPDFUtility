@@ -1,1 +1,1 @@
-pdf,spread,samenvoegen,splitsen,ordenen,manga,draaien,bijsnijden,bewerken,lezer,scanner,document
+samenvoegen,manga,strip,draaien,bijsnijden,verwijderen,bewerken,lezer,scanner,offline,gratis,boek

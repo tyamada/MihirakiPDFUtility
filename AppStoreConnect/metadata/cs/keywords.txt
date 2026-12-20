@@ -1,1 +1,1 @@
-pdf,dvojstránka,sloučit,rozdělit,řadit,manga,otočit,ořezat,editor,čtečka,skener,náhled,dokument
+sloučit,manga,komiks,otočit,ořezat,smazat,editor,čtečka,skener,náhled,dokument,offline,zdarma,kniha

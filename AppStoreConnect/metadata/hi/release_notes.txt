@@ -1,2 +1,3 @@
-इस संस्करण में नया क्या है:
-- ऐप इंटरफ़ेस के लिए हिंदी, नॉर्वेजियन (बोकमाल) और मलय भाषा का पूर्ण समर्थन जोड़ा गया
+What's New in 1.0.10:
+- Added 7 new UI and App Store languages: Romanian, Hungarian, Ukrainian, Hebrew (RTL), Slovak, Croatian, and Catalan (now 34 UI languages and 33 App Store languages)
+- Improved App Store search keywords and metadata

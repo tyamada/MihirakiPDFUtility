@@ -1,0 +1,2 @@
+Novosti u verziji 1.0.10:
+- Dodana puna podrška za hrvatski, rumunjski, mađarski, ukrajinski, hebrejski (RTL), slovački i katalonski (34 jezika sučelja)

@@ -1,1 +1,3 @@
-首版發布。支援於 iPhone 與 iPad 上進行 PDF 雙頁檢視、頁面分割、合併與整理。
+What's New in 1.0.10:
+- Added 7 new UI and App Store languages: Romanian, Hungarian, Ukrainian, Hebrew (RTL), Slovak, Croatian, and Catalan (now 34 UI languages and 33 App Store languages)
+- Improved App Store search keywords and metadata

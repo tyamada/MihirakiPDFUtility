@@ -1,1 +1,1 @@
-pdf,spread,merge,split,reorder,manga,rotate,crop,editor,reader,scanner,preview,document
+merge,combine,manga,comic,crop,rotate,delete,editor,reader,viewer,book,scan,offline,free,pages,trim

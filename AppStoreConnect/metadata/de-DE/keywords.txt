@@ -1,1 +1,1 @@
-PDF,Doppelseite,teilen,verbinden,sortieren,Manga,drehen,zuschneiden,bearbeiten,Reader
+doppelseite,manga,comic,drehen,zuschneiden,löschen,sortieren,editor,reader,scan,offline,kostenlos

@@ -1,0 +1,2 @@
+Újdonságok az 1.0.10-es verzióban:
+- Teljes magyar, román, ukrán, héber (RTL), szlovák, horvát és katalán nyelvi támogatás hozzáadva (34 UI nyelv)

@@ -1,2 +1,3 @@
-الجديد في هذا الإصدار:
-- إضافة دعم كامل للغة العربية (مع دعم RTL) واللغة التركية لواجهة التطبيق
+What's New in 1.0.10:
+- Added 7 new UI and App Store languages: Romanian, Hungarian, Ukrainian, Hebrew (RTL), Slovak, Croatian, and Catalan (now 34 UI languages and 33 App Store languages)
+- Improved App Store search keywords and metadata

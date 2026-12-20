@@ -1,1 +1,1 @@
-pdf,doble pagina,unir,dividir,ordenar,manga,rotar,recortar,editor,lector,escaner,documento
+doble página,unir,ordenar,manga,cómic,rotar,recortar,eliminar,editor,lector,escáner,offline,gratis

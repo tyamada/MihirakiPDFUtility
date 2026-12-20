@@ -1,0 +1,2 @@
+Noutăți în versiunea 1.0.10:
+- Adăugat suport complet pentru română, maghiară, ucraineană, ebraică (RTL), slovacă, croată și catalană (34 de limbi UI)

@@ -82,6 +82,13 @@ LOCALE_MAP = {
     "ar": "ar_SA",
     "ar-SA": "ar_SA",
     "tr": "tr_TR",
+    "ro": "ro_RO",
+    "hu": "hu_HU",
+    "uk": "uk_UA",
+    "he": "he_IL",
+    "sk": "sk_SK",
+    "hr": "hr_HR",
+    "ca": "ca_ES",
     "fil": "fil_PH",
     "ne": "ne_NP",
 }

@@ -1,1 +1,1 @@
-pdf,uppslag,slå ihop,dela,ordna,manga,rotera,beskär,redigera,läsare,skanner,förhandsvisning
+slå ihop,manga,serie,rotera,beskär,radera,redigera,läsare,skanner,offline,gratis,bok,dokument,bilder

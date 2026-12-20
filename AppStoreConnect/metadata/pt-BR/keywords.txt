@@ -1,1 +1,1 @@
-pdf,pagina dupla,juntar,dividir,reordenar,manga,girar,recortar,editor,leitor,scanner
+página dupla,juntar,ordenar,mangá,hq,girar,cortar,excluir,editor,leitor,scanner,offline,grátis

@@ -1,1 +1,1 @@
-pdf,aukeama,yhdistä,jaa,järjestä,manga,kierrä,rajaa,muokkain,lukija,skanneri,esikatselu
+yhdistä,manga,sarjakuva,kierrä,rajaa,poista,muokkain,lukija,skanneri,offline,ilmainen,kirja,kuva

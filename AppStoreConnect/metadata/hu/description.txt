@@ -1,0 +1,20 @@
+A „Mihiraki: PDF Utility” sokoldalú eszköz PDF-oldalak rendezéséhez, szerkesztéséhez és olvasásához iPhone-on és iPaden. Ideális tanuláshoz, munkahelyi dokumentumokhoz, digitális könyvekhez és mangákhoz.
+
+[Főbb funkciók]
+■ Kétoldalas (Mihiraki) nézet
+Tekintsen meg két oldalt egymás mellett, teljes jobbról balra (RTL) olvasási irány támogatással.
+
+■ Fejlett oldalfelosztás
+Ossza szét a kétoldalas íveket külön oldalakra függőlegesen vagy vízszintesen.
+
+■ Rugalmas rendezés és egyesítés
+Rendezze át az oldalakat húzással, egyesítsen több PDF-et, szúrjon be üres oldalakat, forgasson vagy töröljön oldalakat.
+
+■ Margóvágás és képimportálás
+Távolítsa el a felesleges szkennermargókat, vagy hozzon létre új PDF-et képmappákból.
+
+■ 100%-ban helyi feldolgozás
+Minden PDF-művelet kizárólag az eszközén történik, dokumentumai sosem kerülnek külső szerverre.
+
+■ Választható támogatói ikonok
+Minden szerkesztő és olvasó funkció teljesen ingyenes. Opcionális egyszeri támogatással feloldhatók a Bronz, Ezüst és Arany ikonok.

@@ -1,1 +1,1 @@
-PDF,double page,fusionner,diviser,trier,manga,pivoter,recadrer,editeur,lecteur
+double page,manga,bd,fusionner,diviser,rogner,pivoter,éditeur,lecteur,scan,hors ligne,gratuit,livre

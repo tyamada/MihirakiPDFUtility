@@ -1,0 +1,20 @@
+«Mihiraki: PDF Utility» és una eina versàtil per organitzar, editar i llegir pàgines PDF a l'iPhone i l'iPad. Ideal per estudiar, documents de feina, llibres digitalitzats i manga.
+
+[Funcions principals]
+■ Vista de doble pàgina (Mihiraki)
+Visualitza dues pàgines de costat amb suport complet per a la lectura de dreta a esquerra (RTL).
+
+■ Divisió avançada i retall de marges
+Divideix dobles pàgines verticalment o horitzontalment i elimina marges innecessaris d'escaneig.
+
+■ Reordenació flexible i combinació
+Reordena pàgines arrossegant-les, combina diversos PDF, insereix pàgines en blanc i gira o elimina pàgines.
+
+■ Importació de carpetes d'imatges i creació de PDF
+Importa escaneigs o fotos directament i genera un nou document PDF.
+
+■ Processament 100% al dispositiu
+Tot el processament PDF es fa localment al teu dispositiu; els documents no es pugen mai a servidors externs.
+
+■ Icones de suport opcionals
+Totes les funcions d'edició i lectura són totalment gratuïtes. Les propines puntuals opcionals desbloquegen les icones Bronze, Plata i Or.

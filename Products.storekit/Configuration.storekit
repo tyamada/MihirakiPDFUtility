@@ -136,6 +136,41 @@
           "description": "\"Bronz\" destekçi simgesini kalıcı olarak kullanın.",
           "displayName": "Bronz Bahşiş",
           "locale": "tr"
+        },
+        {
+          "description": "Folosește permanent pictograma de susținător „Bronz”.",
+          "displayName": "Bacșiș Bronz",
+          "locale": "ro"
+        },
+        {
+          "description": "A „Bronz” támogatói ikon végleges használata.",
+          "displayName": "Bronz támogatás",
+          "locale": "hu"
+        },
+        {
+          "description": "Постійне використання іконки підтримки «Бронза».",
+          "displayName": "Бронзові чайові",
+          "locale": "uk"
+        },
+        {
+          "description": "שימוש קבוע בסמל התומך \"ברונזה\".",
+          "displayName": "טיפ ברונזה",
+          "locale": "he"
+        },
+        {
+          "description": "Trvalé používanie ikony podporovateľa „Bronz“.",
+          "displayName": "Bronzové sprepitné",
+          "locale": "sk"
+        },
+        {
+          "description": "Trajno koristite ikonu podrške „Bronca”.",
+          "displayName": "Brončana napojnica",
+          "locale": "hr"
+        },
+        {
+          "description": "Fes servir permanentment la icona «Bronze».",
+          "displayName": "Propina Bronze",
+          "locale": "ca"
         }
       ],
       "productID": "supporter_icon_bronze_ut",
@@ -267,6 +302,41 @@
           "description": "\"Gümüş\" destekçi simgesini kalıcı olarak kullanın.",
           "displayName": "Gümüş Bahşiş",
           "locale": "tr"
+        },
+        {
+          "description": "Folosește permanent pictograma de susținător „Argint”.",
+          "displayName": "Bacșiș Argint",
+          "locale": "ro"
+        },
+        {
+          "description": "Az „Ezüst” támogatói ikon végleges használata.",
+          "displayName": "Ezüst támogatás",
+          "locale": "hu"
+        },
+        {
+          "description": "Постійне використання іконки підтримки «Срібло».",
+          "displayName": "Срібні чайові",
+          "locale": "uk"
+        },
+        {
+          "description": "שימוש קבוע בסמל התומך \"כסף\".",
+          "displayName": "טיפ כסף",
+          "locale": "he"
+        },
+        {
+          "description": "Trvalé používanie ikony podporovateľa „Striebro“.",
+          "displayName": "Strieborné sprepitné",
+          "locale": "sk"
+        },
+        {
+          "description": "Trajno koristite ikonu podrške „Srebro”.",
+          "displayName": "Srebrna napojnica",
+          "locale": "hr"
+        },
+        {
+          "description": "Fes servir permanentment la icona «Plata».",
+          "displayName": "Propina Plata",
+          "locale": "ca"
         }
       ],
       "productID": "supporter_icon_silver_ut",
@@ -398,6 +468,41 @@
           "description": "\"Altın\" destekçi simgesini kalıcı olarak kullanın.",
           "displayName": "Altın Bahşiş",
           "locale": "tr"
+        },
+        {
+          "description": "Folosește permanent pictograma de susținător „Aur”.",
+          "displayName": "Bacșiș Aur",
+          "locale": "ro"
+        },
+        {
+          "description": "Az „Arany” támogatói ikon végleges használata.",
+          "displayName": "Arany támogatás",
+          "locale": "hu"
+        },
+        {
+          "description": "Постійне використання іконки підтримки «Золото».",
+          "displayName": "Золоті чайові",
+          "locale": "uk"
+        },
+        {
+          "description": "שימוש קבוע בסמל התומך \"זהב\".",
+          "displayName": "טיפ זהב",
+          "locale": "he"
+        },
+        {
+          "description": "Trvalé používanie ikony podporovateľa „Zlato“.",
+          "displayName": "Zlaté sprepitné",
+          "locale": "sk"
+        },
+        {
+          "description": "Trajno koristite ikonu podrške „Zlato”.",
+          "displayName": "Zlatna napojnica",
+          "locale": "hr"
+        },
+        {
+          "description": "Fes servir permanentment la icona «Or».",
+          "displayName": "Propina Or",
+          "locale": "ca"
         }
       ],
       "productID": "supporter_icon_gold_ut",
