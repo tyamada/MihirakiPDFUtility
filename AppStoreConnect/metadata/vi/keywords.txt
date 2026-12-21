@@ -1,1 +1,1 @@
-ghép,sắp xếp,trang đôi,truyện tranh,manga,xoay,cắt lề,xóa,chỉnh sửa,đọc,quét,ảnh,ngoại tuyến,miễn phí,sách
+ghép,sắp xếp,trang đôi,truyện tranh,manga,xoay,cắt lề,xóa,chỉnh sửa,đọc,quét,ngoại tuyến,miễn phí
