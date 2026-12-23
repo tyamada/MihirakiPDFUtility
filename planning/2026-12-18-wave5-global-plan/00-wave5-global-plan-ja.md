@@ -62,5 +62,12 @@
 - **審査提出完了（2026-12-21 09:47 JST）**：
   - `1.0.10 (Build 13)`（36 `.lproj`）アーカイブ＆アップロード・輸出コンプライアンス解消済み。
   - 既存 26 言語の ASO キーワード＆リリースノート更新 ＋ 新規 7 言語のメタデータ・アプリ情報・プライバシー URL・3 デバイス計 42 枚スクショ保存・再読込検証済み（計 **33 ストア言語**）。
-  - **提出 ID**：`1ecf3465-f9b3-4078-9d47-a3d9d0ae589d`（ステータス：**`審査待ち`**・`1件のアイテム`・エラー 0 件、`1.0.9` は `配信準備完了` 維持）。
+  - **提出 ID**：`1ecf3465-f9b3-4078-9d47-a3d9d0ae589d`（初回提出：`2026-12-21 09:47 JST`）。
+- **Guideline 2.3.4 指摘対応・再提出完了（2026-12-23 14:34 JST）**：
+  - **指摘内容（2026-12-23 10:31 JST）**：Guideline 2.3.4（App Preview 動画の画面キャプチャ周囲のフレーミング／外枠のみ指摘。バイナリ・ローカライズ・スクショ・ASO は指摘なし）。
+  - **差し替え対象（全 33 言語・全サイズ調査で特定した 3 スロット）**：
+    1. `en-US` — `Dynamic Island搭載iPhone （中型ディスプレイ）`：`Mihiraki-App-Preview-en-US-revised.mp4` → `Mihiraki-App-Preview-en-US-frameless.mp4`（`886×1920`, 20.6s, 30fps, H.264/AAC, 外枠なしフルブリード）
+    2. `zh-Hant` — `Dynamic Island搭載iPhone （中型ディスプレイ）`：`App-Preview-zh-Hant-TW-iPhone.mp4` → `Mihiraki-App-Preview-zh-Hant-iPhone-frameless.mp4`（`886×1920`, 20.6s, 30fps, H.264/AAC, 外枠なしフルブリード）
+    3. `zh-Hant` — `iPad 13インチディスプレイ`：`App-Preview-zh-Hant-HK-iPad.mp4` → `Mihiraki-App-Preview-zh-Hant-iPad-frameless.mp4`（`1200×1600`, 20.6s, 30fps, H.264/AAC, 外枠なしフルブリード）
+  - **返信・再提出**：App Review へ英語で修正報告を返信（`2026-12-23 14:33 JST`）し、`iOS 1.0.10 (Build 13)` を再提出（`2026-12-23 14:34 JST`）。リロード後に **`審査待ち`**（`1件のアイテム`、`1.0.9` は `配信準備完了` 維持）を確認済み。
   - **承認後の予定**：`README.md` / `README_ja.md`・`docs/index*.html`（27→34言語表記）更新 → X 告知 → 3 IAP への新規 7 言語（`ro`, `hu`, `uk`, `he`, `sk`, `hr`, `ca`）一括提出。
