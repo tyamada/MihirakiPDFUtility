@@ -70,4 +70,6 @@
     2. `zh-Hant` — `Dynamic Island搭載iPhone （中型ディスプレイ）`：`App-Preview-zh-Hant-TW-iPhone.mp4` → `Mihiraki-App-Preview-zh-Hant-iPhone-frameless.mp4`（`886×1920`, 20.6s, 30fps, H.264/AAC, 外枠なしフルブリード）
     3. `zh-Hant` — `iPad 13インチディスプレイ`：`App-Preview-zh-Hant-HK-iPad.mp4` → `Mihiraki-App-Preview-zh-Hant-iPad-frameless.mp4`（`1200×1600`, 20.6s, 30fps, H.264/AAC, 外枠なしフルブリード）
   - **返信・再提出**：App Review へ英語で修正報告を返信（`2026-12-23 14:33 JST`）し、`iOS 1.0.10 (Build 13)` を再提出（`2026-12-23 14:34 JST`）。リロード後に **`審査待ち`**（`1件のアイテム`、`1.0.9` は `配信準備完了` 維持）を確認済み。
-  - **承認後の予定**：`README.md` / `README_ja.md`・`docs/index*.html`（27→34言語表記）更新 → X 告知 → 3 IAP への新規 7 言語（`ro`, `hu`, `uk`, `he`, `sk`, `hr`, `ca`）一括提出。
+- **承認・配信開始（2026-12-24 確認）**：
+  - `iOS 1.0.10 (Build 13)` が **`審査完了`（`承認済み`）→ `配信準備完了`** に到達。
+  - `README.md` / `README_ja.md` および `docs/index*.html`（全 34 言語）を `1.0.10`・`34言語` 表記へ更新。

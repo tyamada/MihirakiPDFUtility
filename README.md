@@ -1,6 +1,6 @@
 # MihirakiPDFUtility
 
-Available on the [App Store](https://apps.apple.com/app/id6814705870) in 172 countries/regions worldwide (as of December 19, 2026; iOS 1.0.9 is live with 27-language UI, 26 App Store/IAP localizations, and 27-language documentation pages, covering all App Store territories except China mainland, Russia, and Belarus). See the [latest Wave 5 global rollout record (Japanese)](planning/2026-12-18-wave5-global-plan/00-wave5-global-plan-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
+Available on the [App Store](https://apps.apple.com/app/id6814705870) in 172 countries/regions worldwide (as of December 24, 2026; iOS 1.0.10 is live with 34-language UI, 33 App Store localizations, and 34-language documentation pages, covering all App Store territories except China mainland, Russia, and Belarus). See the [latest Wave 5 global rollout record (Japanese)](planning/2026-12-18-wave5-global-plan/00-wave5-global-plan-ja.md) and the earlier [November 23 publication record (Japanese)](docs/PUBLICATION_STATUS_20261123.ja.md).
 
 English | [日本語](README_ja.md)
 
@@ -29,7 +29,7 @@ This repository was created to develop a new app based on code and specification
 - Run an on-device CPU, memory and PDF workflow performance test from Settings > Diagnostics > Run Performance Test
 - View or copy on-device diagnostic logs from Settings > Diagnostics > View Diagnostic Logs; logs exclude personal information and PDF contents and expire after 14 days (pruned on startup/read/write)
 - Review diagnostic test reports before manually sharing them; reports are not sent automatically. The separate performance test report can include the device name, so check its contents before sharing
-- User interface localized in 27 languages (Japanese, English, Korean, Simplified Chinese, Traditional Chinese, German, French, Spanish, Portuguese, Italian, Thai, Vietnamese, Filipino, Nepali, Indonesian, Norwegian Bokmål, Hindi, Malay, Dutch, Swedish, Danish, Finnish, Polish, Czech, Greek, Arabic [RTL], and Turkish)
+- User interface localized in 34 languages (Japanese, English, Korean, Simplified Chinese, Traditional Chinese, German, French, Spanish, Portuguese, Italian, Thai, Vietnamese, Filipino, Nepali, Indonesian, Norwegian Bokmål, Hindi, Malay, Dutch, Swedish, Danish, Finnish, Polish, Czech, Greek, Arabic [RTL], Turkish, Romanian, Hungarian, Ukrainian, Hebrew [RTL], Slovak, Croatian, and Catalan)
 - Sample manga catalog v2 (51 volumes across 17 locales) and official YouTube Shorts video guides
 - Optional non-consumable In-App Purchases for permanent Bronze, Silver, and Gold supporter icons
 - Marketing, privacy and support pages for GitHub Pages
